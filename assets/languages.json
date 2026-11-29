@@ -325,6 +325,18 @@
             "zh-CN": "如果你拥有使魔【半妖精】（或称Pixie）, 召唤她并坐上椅子, 之后不进行操作大约1分钟后, 她会唱一首叫【夜曲】的日文歌。\n\n注意: 半妖精的衣服是绿的, 使魔列表里的名称是 'Yousei' ...\n而不是蓝色衣服，使魔列表里名称是 'Faerie' 的那只!\n\n注意2: 当前这个使魔只能通过随机生成器或开启修改器选项>修改装备中的【'Sprite Card (JP)'】来启用!",
             "fr-FR": "Si vous avez la Fée, aussi connue comme Pixie, invoquée et que vous\nrestez assis une minute sur une chaise, elle commencera à chanter 'Nocturne', en Japonais.\n\nNote: Il s'agit de celle avec la tenue verte, aussi appelée 'Yousei' en Japonais...\nPas celle avec la tenue bleue qui est appelée 'Faerie' en Anglais.\n\nNote 2: Ce familier est seulement disponible ACTUELLEMENT via le randomizer ou en vous donnant l'objet 'Spirit Card(JP)' dans le menu de triche de l'inventaire."
         },
+        "qol.double_xp": {
+            "en": "2x XP Gain"
+        },
+        "qol.double_xp.hint": {
+            "en": "Doubles experience points earned from defeating enemies."
+        },
+        "qol.high_drop_rate": {
+            "en": "2x Item Drop Rate"
+        },
+        "qol.high_drop_rate.hint": {
+            "en": "Doubles enemy rare and uncommon item drop rates."
+        },
         "startup.title": {
             "en": "SymphonyRecomp",
             "pt-BR": "SymphonyRecomp",

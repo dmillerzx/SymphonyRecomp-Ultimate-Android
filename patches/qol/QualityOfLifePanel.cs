@@ -38,6 +38,8 @@ public sealed class QualityOfLifePanel : IPanel
         /* Enhancements */
         ImGui.SeparatorText(Localization.T("qol.enhancements"));
         Toggle(QualityOfLifeOptions.RestoreFairySong, "qol.fairy_song");
+        Toggle(QualityOfLifeOptions.DoubleXp, "qol.double_xp");
+        Toggle(QualityOfLifeOptions.HighDropRate, "qol.high_drop_rate");
 
         IsOpen = open;
         ImGui.End();

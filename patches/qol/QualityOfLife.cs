@@ -20,11 +20,13 @@ public static class QualityOfLifeOptions
     public static readonly Option<bool> SkipPrologue = Options.Bool("qol.skip_prologue");
 
     public static readonly Option<bool> RestoreFairySong = Options.Bool("qol.fairy_song");
+    public static readonly Option<bool> DoubleXp = Options.Bool("qol.double_xp");
+    public static readonly Option<bool> HighDropRate = Options.Bool("qol.high_drop_rate");
 
     public static IEnumerable<Option<bool>> All =>
     [
         ColorBlind, RemoveFlashing, BugFixes, ClearFile, AntiFreeze, InfiniteWingSmash, UseEasySpellInput,
-        IncreaseInvincibilityFrames, SkipPrologue, RestoreFairySong
+        IncreaseInvincibilityFrames, SkipPrologue, RestoreFairySong, DoubleXp, HighDropRate
     ];
 }
 
@@ -42,6 +44,12 @@ internal class QualityOfLife
 
     /* Enhancements */
     public static bool RestoreFairySong;
+    public static bool DoubleXpEnabled;
+    public static bool HighDropRateEnabled;
+
+    static uint _dropEnemyDef;
+    static ushort _dropSavedRare;
+    static ushort _dropSavedUncommon;
 
     public static void Load()
     {
@@ -58,6 +66,8 @@ internal class QualityOfLife
 
         /* Enhancements */
         RestoreFairySong = QualityOfLifeOptions.RestoreFairySong;
+        DoubleXpEnabled = QualityOfLifeOptions.DoubleXp;
+        HighDropRateEnabled = QualityOfLifeOptions.HighDropRate;
     }
 
     //note to eldrich from flaffy, later if possible try using the Pallete class, it has some helper functions to easy this out!
@@ -214,5 +224,37 @@ internal class QualityOfLife
             return false;
         }
         return true;
+    }
+
+    public static bool DoubleXp(CpuContext c, IMemory m)
+    {
+        if (QualityOfLife.DoubleXpEnabled && c.A1 != 0x8000u && c.A1 != 0x4000u && c.A1 != 0x2000u && c.A0 != 0)
+        {
+            c.A0 *= 2u;
+        }
+        return true;
+    }
+
+    public static bool HighDropRatePre(CpuContext c, IMemory m)
+    {
+        _dropEnemyDef = 0;
+        if (!QualityOfLife.HighDropRateEnabled || c.A0 == 0) return true;
+        if (m.ReadU32(0x8003C87Cu) != 0x800FFA70u) return true;
+        _dropEnemyDef = c.A0;
+        _dropSavedRare = m.ReadU16(c.A0 + 0x1Eu);
+        _dropSavedUncommon = m.ReadU16(c.A0 + 0x20u);
+        if (_dropSavedRare > 0)
+            m.WriteU16(c.A0 + 0x1Eu, (ushort)System.Math.Min(255, _dropSavedRare * 2));
+        if (_dropSavedUncommon > 0)
+            m.WriteU16(c.A0 + 0x20u, (ushort)System.Math.Min(255, _dropSavedUncommon * 2));
+        return true;
+    }
+
+    public static void HighDropRatePost(CpuContext c, IMemory m)
+    {
+        if (_dropEnemyDef == 0) return;
+        m.WriteU16(_dropEnemyDef + 0x1Eu, _dropSavedRare);
+        m.WriteU16(_dropEnemyDef + 0x20u, _dropSavedUncommon);
+        _dropEnemyDef = 0;
     }
 }

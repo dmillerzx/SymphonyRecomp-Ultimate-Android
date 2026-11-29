@@ -2076,6 +2076,24 @@
             "target": "Recompiled.QualityOfLife.EasyIFrames"
         },
         {
+            "overlay": "dra",
+            "function": "func_800FE2D0",
+            "mode": "pre",
+            "target": "Recompiled.QualityOfLife.DoubleXp"
+        },
+        {
+            "overlay": "dra",
+            "function": "func_800FFA70",
+            "mode": "pre",
+            "target": "Recompiled.QualityOfLife.HighDropRatePre"
+        },
+        {
+            "overlay": "dra",
+            "function": "func_800FFA70",
+            "mode": "post",
+            "target": "Recompiled.QualityOfLife.HighDropRatePost"
+        },
+        {
             "overlay": "bo3",
             "function": "func_801A1BE8",
             "mode": "pre",
