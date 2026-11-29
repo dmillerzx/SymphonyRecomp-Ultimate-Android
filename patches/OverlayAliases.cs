@@ -144,3 +144,9 @@ public static partial class SoTN_rnz1
 {
     public static void func_801B066C(CpuContext c, IMemory m) => SoTN_rnz1.func_801B0720(c, m);
 }
+public static partial class SoTN_bo4
+{
+    public static void func_801BA694(CpuContext c, IMemory m) => Dispatcher.Call(c, m, 0x801BA694u);
+    public static void func_801BB288(CpuContext c, IMemory m) => Dispatcher.Call(c, m, 0x801BB288u);
+    public static void func_801BB4AC(CpuContext c, IMemory m) => Dispatcher.Call(c, m, 0x801BB4ACu);
+}
