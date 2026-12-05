@@ -67,6 +67,10 @@ public sealed class StatsCheatPanel : IPanel
 
         ImGui.SeparatorText("Resources");
         Input("Gold", () => Player.Gold, v => Player.Gold = v);
+        ImGui.SameLine();
+        if (ImGui.SmallButton("+10k##gold")) Player.Gold = Math.Min(999999, Player.Gold + 10000);
+        ImGui.SameLine();
+        if (ImGui.SmallButton("Max##gold")) Player.Gold = 999999;
         Input("EXP", () => Player.Exp, v => Player.Exp = v);
 
         //ImGui.SeparatorText("Map");
