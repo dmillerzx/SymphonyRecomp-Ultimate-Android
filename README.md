@@ -12,6 +12,12 @@
   <a href="https://github.com/dmillerzx/SymphonyRecomp-Ultimate-Android/issues">
     <img src="https://img.shields.io/github/issues/dmillerzx/SymphonyRecomp-Ultimate-Android?style=for-the-badge&amp;color=orange" alt="GitHub Issues">
   </a>
+  <a href="https://github.com/dmillerzx/SymphonyRecomp-Ultimate-Android/releases">
+    <img src="https://img.shields.io/github/downloads/dmillerzx/SymphonyRecomp-Ultimate-Android/total?style=for-the-badge&color=teal" alt="Total Downloads">
+  </a>
+  <a href="https://github.com/dmillerzx/SymphonyRecomp-Ultimate-Android/actions/workflows/build.yml">
+    <img src="https://img.shields.io/github/actions/workflow/status/dmillerzx/SymphonyRecomp-Ultimate-Android/build.yml?style=for-the-badge&label=Android%20CI" alt="Android CI">
+  </a>
 </p>
 
 > [!NOTE]
@@ -21,6 +27,9 @@
 > * **SOTN Ultimate v1.5 Credit**: All Ultimate gameplay enhancements, Saturn content, PSP dub/script, and ROM hack patches belong to **[renanbianchi/sotn-ultimate](https://github.com/renanbianchi/sotn-ultimate)** (*Castlevania: SotN Ultimate*).
 > * **Issue Reporting**: Please do **not** open issues for this fork on `BlackLabelHQ`, `sergiomanzur`, `renanbianchi/sotn-ultimate`, or the SOTN Decomp project. Report issues specific to this build on [dmillerzx/SymphonyRecomp-Ultimate-Android](https://github.com/dmillerzx/SymphonyRecomp-Ultimate-Android/issues).
 > * **No Game Assets (Pre-Patched Ultimate v1.5 Disc Required)**: This repository and its releases contain **no game data**. Because *SotN Ultimate* combines PS1 USA, Saturn JP, and PSP assets at build time, you must supply your own **pre-patched Castlevania: Symphony of the Night (Ultimate v1.5)** `.bin`/`.cue` disc image built using [renanbianchi/sotn-ultimate](https://github.com/renanbianchi/sotn-ultimate) (unpatched vanilla USA dumps are not compatible with this Ultimate recompilation build).
+
+> [!TIP]
+> **Save Data & Checksum Verification**: Save files and runtime logs live in `/sdcard/Android/data/com.blacklabelhq.sotn/files/` (back up this folder before uninstalling if a signing key ever rotates). Every release includes a `.sha256` file (`sha256sum -c SymphonyRecomp-Ultimate-*.apk.sha256`).
 
 <p align="center">
   <img src="docs/assets/icon.png" width="128" height="128" alt="SymphonyRecomp Ultimate Android Icon" /><br>
