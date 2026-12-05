@@ -35,7 +35,8 @@ jobs:
           dotnet-version: '10.0.x'
 
       - name: Install .NET Android workload
-        run: dotnet workload install android
+        working-directory: /tmp
+        run: sudo env "PATH=$PATH" dotnet workload install android
 
       - name: Build RecompOne Recompiler
         run: dotnet build RecompOne/RecompOne.Recompiler/RecompOne.Recompiler.csproj -c Release
