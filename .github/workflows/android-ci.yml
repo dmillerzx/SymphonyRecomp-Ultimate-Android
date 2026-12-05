@@ -1,0 +1,44 @@
+name: Android CI
+
+on:
+  push:
+    branches:
+      - android-port-ultimate
+      - main
+  pull_request:
+    branches:
+      - android-port-ultimate
+      - main
+  workflow_dispatch:
+
+jobs:
+  build-android-runtime:
+    name: Build .NET 10 Android Runtime & Recompiler
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up .NET 10
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Install .NET Android workload
+        run: dotnet workload install android
+
+      - name: Build RecompOne Recompiler
+        run: dotnet build RecompOne/RecompOne.Recompiler/RecompOne.Recompiler.csproj -c Release
+
+      - name: Build RecompOne Android Runtime (net10.0-android)
+        run: dotnet build RecompOne/RecompOne.Runtime/RecompOne.Runtime.csproj -c Release -f net10.0-android
