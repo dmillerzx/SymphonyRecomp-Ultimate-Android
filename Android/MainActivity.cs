@@ -1273,6 +1273,8 @@ namespace RecompOne.SoTN.Android
                 .Toggle("Skip prologue", QualityOfLifeOptions.SkipPrologue.Value, v => Set(QualityOfLifeOptions.SkipPrologue, v))
                 .Section("Enhancements")
                 .Toggle("Restore Sprite's Nocturne song", QualityOfLifeOptions.RestoreFairySong.Value, v => Set(QualityOfLifeOptions.RestoreFairySong, v))
+                .Toggle("2x XP gain", QualityOfLifeOptions.DoubleXp.Value, v => Set(QualityOfLifeOptions.DoubleXp, v))
+                .Toggle("2x item drop rate", QualityOfLifeOptions.HighDropRate.Value, v => Set(QualityOfLifeOptions.HighDropRate, v))
                 .Back("Back", ShowMenuDialog)
                 .Show();
         }
