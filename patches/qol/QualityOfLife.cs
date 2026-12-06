@@ -239,7 +239,7 @@ internal class QualityOfLife
     {
         _dropEnemyDef = 0;
         if (!QualityOfLife.HighDropRateEnabled || c.A0 == 0) return true;
-        if (m.ReadU32(0x8003C87Cu) != 0x800FFA70u) return true;
+        if (m.ReadU32(0x8003C87Cu) != 0x800FE2D0u) return true;
         _dropEnemyDef = c.A0;
         _dropSavedRare = m.ReadU16(c.A0 + 0x1Eu);
         _dropSavedUncommon = m.ReadU16(c.A0 + 0x20u);

@@ -2077,19 +2077,19 @@
         },
         {
             "overlay": "dra",
-            "function": "func_800FE2D0",
+            "function": "func_800FCC74",
             "mode": "pre",
             "target": "Recompiled.QualityOfLife.DoubleXp"
         },
         {
             "overlay": "dra",
-            "function": "func_800FFA70",
+            "function": "func_800FE2D0",
             "mode": "pre",
             "target": "Recompiled.QualityOfLife.HighDropRatePre"
         },
         {
             "overlay": "dra",
-            "function": "func_800FFA70",
+            "function": "func_800FE2D0",
             "mode": "post",
             "target": "Recompiled.QualityOfLife.HighDropRatePost"
         },

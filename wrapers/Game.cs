@@ -53,7 +53,7 @@ public enum MenuCategory
 public static class Game
 {
     public const uint EntitiesAddr = 0x800733D8u;
-    public const uint StatusAddr = 0x80097964u;
+    public const uint StatusAddr = 0x80097978u;
     public const uint PlayerStateAddr = 0x80072BD0u;
     public const uint PlayableCharacterAddr = 0x8003C9A0u;
     public const uint CurrentEntityAddr = 0x8006C3B8u;
