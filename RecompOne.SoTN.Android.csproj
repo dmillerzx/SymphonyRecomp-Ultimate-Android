@@ -9,8 +9,8 @@
     <ApplicationId Condition="'$(TestSuffix)' != ''">com.blacklabelhq.sotn$(TestSuffix)</ApplicationId>
     <!-- ApplicationVersion is the integer versionCode Android compares on update, so it only
          ever goes up. ApplicationDisplayVersion is what players see. -->
-    <ApplicationVersion>26</ApplicationVersion>
-    <ApplicationDisplayVersion>0.14.9</ApplicationDisplayVersion>
+    <ApplicationVersion>27</ApplicationVersion>
+    <ApplicationDisplayVersion>0.14.10</ApplicationDisplayVersion>
     <AndroidPackageFormat>apk</AndroidPackageFormat>
     <AndroidGenerateAppBundle>false</AndroidGenerateAppBundle>
     <UseFlagsAttributeForFlags>true</UseFlagsAttributeForFlags>

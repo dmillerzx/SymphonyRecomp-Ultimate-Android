@@ -294,15 +294,38 @@ namespace RecompOne.SoTN.Android
         // the SDL view and this activity each only see the events the other did not
         // consume, so a DOWN could arrive without its matching UP and latch a button on
         // forever. Polling is self-correcting; event mirroring is not.
+        public override bool DispatchKeyEvent(KeyEvent? e)
+        {
+            if (e != null && (e.KeyCode == Keycode.Back || e.KeyCode == Keycode.Menu))
+            {
+                if (e.Action == KeyEventActions.Down && e.RepeatCount == 0)
+                {
+                    ShowMenuDialog();
+                }
+                return true;
+            }
+            return base.DispatchKeyEvent(e);
+        }
+
         public override bool OnKeyDown(Keycode keyCode, KeyEvent? e)
         {
             if (keyCode == Keycode.Back || keyCode == Keycode.Menu)
             {
-                ShowMenuDialog();
+                if (e == null || e.RepeatCount == 0)
+                {
+                    ShowMenuDialog();
+                }
                 return true;
             }
             return base.OnKeyDown(keyCode, e);
         }
+
+#pragma warning disable CA1422
+        public override void OnBackPressed()
+        {
+            ShowMenuDialog();
+        }
+#pragma warning restore CA1422
 
         // --- TOUCH OVERLAY CREATION (PSX LAYOUT) ---
 
