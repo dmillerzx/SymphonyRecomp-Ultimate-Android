@@ -55,6 +55,9 @@ namespace RecompOne.SoTN.Android
         static readonly Option<string> ModsPathOption =
             Options.String("android.mods_path", "");
 
+        static readonly Option<bool> DualScreenMapOption =
+            Options.Bool("android.dual_screen_map", false);
+
         public const string KeyModsPath = "android.mods_path";
 
         public const bool DefaultTouchVisible = false;
@@ -89,6 +92,12 @@ namespace RecompOne.SoTN.Android
         {
             get => ModsPathOption.Value ?? "";
             set { ModsPathOption.Value = value ?? ""; Save(); }
+        }
+
+        public static bool DualScreenMap
+        {
+            get => DualScreenMapOption.Value;
+            set { DualScreenMapOption.Value = value; Save(); }
         }
 
         public static MainActivity.ScreenOrientationMode Orientation

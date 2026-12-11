@@ -136,6 +136,7 @@ namespace RecompOne.SoTN.Android
             };
 
             SetupTouchControls();
+            _secondaryMap = new SecondaryMapManager(this);
             HostWindow.OnMenuRequested = () => RunOnUiThread(ShowMenuDialog);
             ShowSplashScreen();
         }
@@ -380,6 +381,7 @@ namespace RecompOne.SoTN.Android
         protected override void OnPause()
         {
             base.OnPause();
+            _secondaryMap?.Stop();
             Console.WriteLine("[Android] MainActivity OnPause - pausing audio and resetting controls.");
             Audio.Pause();
             // Release every on-screen button. The physical pad is polled from SDL, so it
@@ -393,9 +395,11 @@ namespace RecompOne.SoTN.Android
             ApplyFullScreenImmersive();
             Console.WriteLine("[Android] MainActivity OnResume - resuming audio.");
             Audio.Resume();
+            _secondaryMap?.Start();
         }
 
         private TouchOverlayView? _touchView;
+        private SecondaryMapManager? _secondaryMap;
 
         private void SetupTouchControls()
         {
@@ -922,6 +926,11 @@ namespace RecompOne.SoTN.Android
                 .Section("Screen")
                 .Item("Orientation", orientStr, ShowOrientationSubmenu)
                 .Item("Aspect ratio", aspectStr, ShowAspectRatioSubmenu)
+                .Toggle("Dual-screen castle map", AndroidSettings.DualScreenMap, on =>
+                {
+                    AndroidSettings.DualScreenMap = on;
+                    _secondaryMap?.Refresh();
+                })
                 .Section("Rendering")
                 .Item("Render scale", RenderScaleLabel(DisplayOptions.RenderScale.Value), ShowRenderScaleSubmenu)
                 .Toggle("VSync", DisplayOptions.VSync.Value, on =>
