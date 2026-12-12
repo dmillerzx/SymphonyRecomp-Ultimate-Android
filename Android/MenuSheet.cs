@@ -43,8 +43,8 @@ namespace RecompOne.SoTN.Android
         public MenuSheet(Activity activity, string title, string? subtitle = null)
         {
             _activity = activity;
-            _title = title;
-            _subtitle = subtitle;
+            _title = AndroidStrings.T(title);
+            _subtitle = subtitle != null ? AndroidStrings.T(subtitle) : null;
         }
 
         private float Dp(float v) => v * (_activity.Resources?.DisplayMetrics?.Density ?? 1f);
@@ -53,11 +53,12 @@ namespace RecompOne.SoTN.Android
         /// <summary>A quiet caption that groups the rows beneath it.</summary>
         public MenuSheet Section(string label)
         {
+            string localized = AndroidStrings.T(label);
             _rows.Add(parent =>
             {
                 var tv = new TextView(_activity)
                 {
-                    Text = label.ToUpperInvariant(),
+                    Text = localized.ToUpperInvariant(),
                     LetterSpacing = 0.18f,
                     TextSize = 11f,
                 };
@@ -72,7 +73,9 @@ namespace RecompOne.SoTN.Android
         /// <summary>A tappable row. <paramref name="value"/> shows the current setting on the right.</summary>
         public MenuSheet Item(string label, string? value, Action onClick, bool danger = false)
         {
-            _rows.Add(parent => parent.AddView(BuildRow(label, value, onClick, danger, null)));
+            string l = AndroidStrings.T(label);
+            string? v = value != null ? AndroidStrings.T(value) : null;
+            _rows.Add(parent => parent.AddView(BuildRow(l, v, onClick, danger, null)));
             return this;
         }
 
@@ -84,11 +87,12 @@ namespace RecompOne.SoTN.Android
         /// <summary>An on/off row. The sheet stays open so several can be flipped in one visit.</summary>
         public MenuSheet Toggle(string label, bool isOn, Action<bool> onChanged)
         {
+            string l = AndroidStrings.T(label);
             _rows.Add(parent =>
             {
                 bool state = isOn;
                 LinearLayout? row = null;
-                row = BuildRow(label, null, () =>
+                row = BuildRow(l, null, () =>
                 {
                     state = !state;
                     onChanged(state);
@@ -102,7 +106,7 @@ namespace RecompOne.SoTN.Android
         /// <summary>Footer action. Defaults to closing; pass an action to return to a parent menu.</summary>
         public MenuSheet Back(string label, Action onBack)
         {
-            _backLabel = label;
+            _backLabel = AndroidStrings.T(label);
             _onBack = onBack;
             return this;
         }
