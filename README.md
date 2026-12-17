@@ -64,6 +64,7 @@
 | **QOL & Castle Entrance (`NO3`) Fixes** | Fixed `Skip Prologue` on Ultimate v1.5, gated `Tetra Spirit`/`Hellfire` behind `UseEasySpellInput`, fixed `DoGravityJump` early return, unhooked mis-mapped `RemoveFlashes` from `CreateHPNumMove`, and resolved the `NO3` stack-leak crash |
 | **Expanded QoL, Cheats & Gladius Fixes (`v0.14.7`–`v0.14.9`)** | Exposes **2x XP Gain** and **2x Item Drop Rate** toggles (`func_800FCC74` / `func_800FE2D0`), **Gold Max** button, on-demand `bo4` / weapon swaps, Ultimate `StatusAddr` (`0x80097978`) fix for Cheats/Stats/Inventory, and `+0x20` `w0_000`/`w1_000` funcmap fix for Gladius |
 | **Dual-Screen Map & Menu Nav (`v0.14.10`–`v0.14.11`)** | Intercepts Android Back/gesture nav in `DispatchKeyEvent`/`OnBackPressed` (plus `Select+Start`, `R3`, `Guide` chords) and adds an opt-in **Dual-screen castle map** (`Display` settings) via Android `Presentation` |
+| **Interactive Dual-Screen, Localization & Teleport Fix (`v0.14.12`–`v0.14.15`)** | Fixes food consumables (`w0_021`/`w1_021`) and teleport room invisible walls (`stwrp`/`strwrp`), adds 6-language Android menu localization (`es`/`pt`/`fr`/`de`/`ja`/`it`), live `CastleMap` (`0x8006BB74`) + interactive `EQUIPMENT`/`RELICS` dual-screen tabs, and SAF save-state export/import sharing |
 | **True 16:9 Widescreen & Edge Clamping** | Uses `WindowManager.MaximumWindowMetrics` / `Display.GetRealMetrics` for exact `1.778` (`1920x1080`) aspect detection, full `RenderTilemapWide` column expansion, and background edge clamping |
 | **FMV, Room Fills & GLES Fixes** | Clamps cross-buffer `offY` in `GlCore.PresentDisplay`, embeds `room_fills.json` with unpacked asset fallback, reattaches GLES `_presentTex` to `_presentFbo`, and strips `noperspective` for Adreno stability |
 | **60 FPS Handheld Tuning & Adaptive Icon** | Compiles Release with `PublishTrimmed=false` / `AndroidLinkMode=None`, removes per-flush `GlDiag` logcat spam and `glReadPixels` GPU stalls, defaults to `RenderScale = 2`, widens `WaitVBlanks` sleep margin (`4.0ms`), and includes a full-bleed adaptive icon |
@@ -86,7 +87,7 @@
 
 - **Native Performance**: Statically recompiled PS1 MIPS to C#/.NET — no emulator and no BIOS file required.
 - **Physical Controllers & Touch Controls**: Full handheld/Bluetooth/USB controller support with PlayStation / Xbox / Nintendo button layouts, plus a customizable PSX touch overlay (D-pad or virtual stick, opacity, and hide toggle).
-- **Save States & Memory Cards**: 5 save-state slots plus `.mcr`/`.mcd`/`.sav` (and DexDrive/VGS) memory card import/export.
+- **Save States & Memory Cards**: 5 save-state slots with Android SAF export/import sharing plus `.mcr`/`.mcd`/`.sav` (and DexDrive/VGS) memory card import/export.
 - **Quality of Life & Cheats**: Skip Prologue, Easy Spell Inputs, Gravity Boots jump fix, 2x XP Gain, 2x Item Drop Rate, Extra Invincibility Frames, Infinite Wing Smash, Colorblind palettes, Anti-Freeze toggles, item/relic/spell editor, and on-device Roslyn C# mod compilation.
 
 ---
