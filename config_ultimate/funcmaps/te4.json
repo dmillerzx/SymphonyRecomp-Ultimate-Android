@@ -152,7 +152,7 @@
     },
     {
       "address": "0x801A2D1C",
-      "name": "CreateEntitiesBelow",
+      "name": "CreateEntitiesToTheLeft",
       "size": 276
     },
     {
@@ -172,7 +172,7 @@
     },
     {
       "address": "0x801A2FD0",
-      "name": "func_801A2FD0",
+      "name": "CreateEntitiesBelow",
       "size": 276
     },
     {
