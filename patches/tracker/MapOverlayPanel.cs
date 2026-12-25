@@ -46,6 +46,7 @@ public sealed class MapOverlayPanel : IPanel
     int _checkSet = 2;
     int _checkSetApplied = -1;
     bool _loaded;
+    bool _wasInPlay;
 
     bool _curValid;
     int _curX, _curY;
@@ -122,6 +123,25 @@ public sealed class MapOverlayPanel : IPanel
     void UpdateMap(IMemory m)
     {
         _curValid = false;
+
+        var gameState = Sotn.Game.State;
+        if (gameState is Sotn.GameState.GameOver or Sotn.GameState.Title or Sotn.GameState.MainMenu
+            or Sotn.GameState.Init or Sotn.GameState.Boot or Sotn.GameState.Ending)
+        {
+            if (_wasInPlay)
+            {
+                Array.Clear(_map1);
+                Array.Clear(_map2);
+                _done.Clear();
+                _curCastle = 1;
+                _wasInPlay = false;
+            }
+            return;
+        }
+        if (gameState != Sotn.GameState.Play || m.ReadU8(Sotn.Game.DemoModeAddr) != 0)
+            return;
+
+        _wasInPlay = true;
 
         int zone = m.ReadU8(ZoneAddr);
         int castleX = m.ReadU8(CastleXAddr);

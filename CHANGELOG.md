@@ -1,3 +1,13 @@
+## [0.14.17] - Unreleased
+
+### Added
+- **Android `.chd` disc import** ([#13](https://github.com/dmillerzx/SymphonyRecomp-Ultimate-Android/pull/13)) — thanks to @SiggeMcKvack!
+- **Dual-Screen Companion Panel (`pettersdark/SymphonyRecomp-DUAL` 0.22 port)**: Ported the cobalt SOTN-styled bottom-screen **Map + Equipment + Relics** `Presentation` (`SotnCompanionSkin`, `CompanionPanel`, `CastleExploration`, `CompanionState`) with game-thread atomic snapshots, 2-column item cards with tracker icons, Zoom-to-Route / Full-Map toggle, and `WindowManagerFlags.NotFocusable` so bottom-screen touches never steal gamepad focus.
+
+### Fixed
+- **Dual-screen castle map stale state on Game Over / New Game**: Bypassed capture throttling when leaving `GameState.Play` (`GameOver`, `MainMenu`, `Title`, `Ending`, `PrologueEnd`, attract-mode demo), gated fresh-play reads on `PlayStep.Default` (`0x80073060 == 3`) after `InitStatsAndGear` clears `g_CastleMap`, hooked `PlayerLoadedEvent` / `SaveLoadedEvent` / `SaveStateManager.DoLoadState`, and auto-cleared desktop `MapOverlayPanel` caches on `GameOver` / `MainMenu`.
+- **SOTN Ultimate v1.5 inventory & relic memory layout**: Anchored pre-`saveName` arrays (`relics`, `spells`, `equipHandCount[176]`, `equipBodyCount[93]`, `equipHandOrder[176]`, `equipBodyOrder[93]`) to `Game.StatusBaseAddr` (`0x80097964`), added Saturn items (`0x0A9`–`0x0AF`, `0x5A`–`0x5C`) and `GodSpeedShoes` (`g_CastleFlags[0x2F0]` @ `0x8003C0DC`), exposed all 31 Ultimate relics in `CompanionState`/`CompanionEquipment`, and handled the 8-row Saturn Holder equip menu layout (`ModEquipRow`).
+
 # pre-release 1.1.2 (this is a pre-release for 1.0.0)
 this is a pre-release, it has a lot of new stuff and wasnt tested as much as a full release, so expect some bugs, please report anything you find!
 

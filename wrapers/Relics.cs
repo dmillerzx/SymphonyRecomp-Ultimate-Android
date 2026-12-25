@@ -32,4 +32,6 @@ public enum Relic
     RibOfVlad = 27,
     RingOfVlad = 28,
     EyeOfVlad = 29,
+    // SOTN Ultimate v1.5 (Saturn relic stored in g_CastleFlags[0x2F0])
+    GodSpeedShoes = 30,
 }

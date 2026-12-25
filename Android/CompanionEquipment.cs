@@ -152,7 +152,7 @@ internal static class CompanionEquipment
     private static bool Available(Request r) => Compatible(r.Slot, r.Id) &&
         (r.Id == EmptyForSlot(r.Slot) || (r.Slot < 2 ? Inventory.GetHandCount(r.Id) : Inventory.GetBodyCount(r.Id)) > 0);
 
-    private static bool RelicAvailable(int id) => (uint)id < Inventory.RelicCount && id is not (23 or 24) &&
+    private static bool RelicAvailable(int id) => (uint)id < Inventory.RelicCount &&
         (Inventory.GetRelic(id) & 1) != 0;
 
     private static bool CandidateAvailable(Request r) => r.Command == Command.SelectRelic
@@ -162,16 +162,23 @@ internal static class CompanionEquipment
     private static bool ValidGame()
     {
         var m = RecompOne.Runtime.Runtime.Mem;
-        return m != null && Game.InGame && !Game.IsLoading && !Game.InPrologue() &&
+        return m != null && Game.InGame && !Game.IsLoading && m.ReadU8(Game.DemoModeAddr) == 0 &&
+            Game.StageId != Stage.Prologue &&
             Game.Character == PlayableCharacter.Alucard && m.ReadU32(Game.PlayableCharacterAddr) == 0;
     }
 
     private static int Step => (int)RecompOne.Runtime.Runtime.Mem!.ReadU32(MenuStepAddress);
 
+    private static int EquipVisualRow(int slot, bool holderEnabled)
+    {
+        if (!holderEnabled || slot < 2) return slot;
+        return slot == 7 ? 2 : slot + 1;
+    }
+
     private static bool SelectionMatches(Request r)
     {
         if (r.Command == Command.SelectRelic)
-            return Game.MenuOpen && Step == 0x22 && Inventory.RelicCursor == (r.Id >= 25 ? r.Id - 2 : r.Id);
+            return Game.MenuOpen && Step == 0x22 && Inventory.RelicCursor == r.Id;
         if (!Game.MenuOpen || Inventory.SelectedCategory != r.Slot || Step != (r.Slot < 2 ? Hand : Body)) return false;
         int index = r.Slot < 2 ? Inventory.HandCursor : Inventory.GetEquipTypeCursor(Inventory.KindOf(r.Id));
         return ItemAt(r.Slot, index) == r.Id;
@@ -180,12 +187,12 @@ internal static class CompanionEquipment
     private static int ItemAt(int slot, int index)
     {
         var m = RecompOne.Runtime.Runtime.Mem!;
-        if (index < 0 || index >= (slot < 2 ? MaxHandListCount : 90)) return -1;
+        if (index < 0 || index >= (slot < 2 ? MaxHandListCount : Inventory.BodyItemCount)) return -1;
         if (slot < 2) return Inventory.GetHandOrder(index);
         uint map = m.ReadU32(MappingAddress);
         if (map < 0x80000000 || map >= 0x80800000) return -1;
         uint orderIndex = m.ReadU32(map + (uint)(index * 4));
-        return orderIndex < 90 ? Inventory.GetBodyOrder((int)orderIndex) : -1;
+        return orderIndex < Inventory.BodyItemCount ? Inventory.GetBodyOrder((int)orderIndex) : -1;
     }
 
     private static bool SetCandidateCursor(Request r)
@@ -341,7 +348,8 @@ internal static class CompanionEquipment
         {
             if (!RelicAvailable(r.Id)) { Finish("This relic is not available in this save."); return; }
             if (step != 0x22) { NavigateToOverview(step, true); return; }
-            int cursor = Inventory.RelicCursor, wanted = r.Id >= 25 ? r.Id - 2 : r.Id;
+            // SOTN Ultimate v1.5 shows all 31 relics (0..30) in two columns without skipping JP slots.
+            int cursor = Inventory.RelicCursor, wanted = r.Id;
             if (cursor == wanted)
             {
                 _candidate = r;
@@ -350,7 +358,6 @@ internal static class CompanionEquipment
             }
             else
             {
-                // The original US list has 28 entries, arranged in two columns.
                 if ((cursor & 1) != (wanted & 1)) Pulse((wanted & 1) == 0 ? Controller.Left : Controller.Right);
                 else Pulse(wanted > cursor ? Controller.Down : Controller.Up);
             }
@@ -364,12 +371,16 @@ internal static class CompanionEquipment
         }
         else if (step == Equip)
         {
+            bool holderEnabled = Inventory.IsHolderEnabled;
+            int totalRows = holderEnabled ? 8 : 7;
             int cursor = Inventory.SelectedCategory;
-            if ((uint)cursor >= 7) { Finish("Invalid original menu cursor."); return; }
+            if ((uint)cursor >= (uint)totalRows) { Finish("Invalid original menu cursor."); return; }
             if (cursor != r.Slot)
             {
-                int down = (r.Slot - cursor + 7) % 7;
-                Pulse(down <= 3 ? Controller.Down : Controller.Up);
+                int curRow = EquipVisualRow(cursor, holderEnabled);
+                int dstRow = EquipVisualRow(r.Slot, holderEnabled);
+                int down = (dstRow - curRow + totalRows) % totalRows;
+                Pulse(down <= totalRows / 2 ? Controller.Down : Controller.Up);
             }
             else if (SetCandidateCursor(r)) Pulse(Controller.Cross);
             else Finish("Item not found in the original list.");

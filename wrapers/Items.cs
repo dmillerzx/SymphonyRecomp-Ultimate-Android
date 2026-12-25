@@ -183,6 +183,14 @@ public enum HandItem
    LibraryCard = 0x0A6,
    AlucartShield = 0x0A7,
    AlucartSword = 0x0A8,
+   // SOTN Ultimate v1.5 (Saturn items)
+   SmellyRice = 0x0A9,
+   DeliciousMeal = 0x0AA,
+   SignedPencilBoard = 0x0AB,
+   AlucardSpear = 0x0AC,
+   WoodlandShield = 0x0AD,
+   AstralDagger = 0x0AE,
+   DoubleBladeAxe = 0x0AF,
 }
 
 public enum BodyItem
@@ -277,4 +285,8 @@ public enum BodyItem
    Nauglamir = 0x57,
    SecretBoots = 0x58,
    AlucartMail = 0x59,
+   // SOTN Ultimate v1.5 (Saturn items)
+   GlaringCloth = 0x5A,
+   RainbowMantle = 0x5B,
+   SongLyricsCard = 0x5C,
 }

@@ -53,7 +53,12 @@ public enum MenuCategory
 public static class Game
 {
     public const uint EntitiesAddr = 0x800733D8u;
+    // Actual start of g_Status (relics/spells/hand+body count & order arrays live here).
+    public const uint StatusBaseAddr = 0x80097964u;
+    // SOTN Ultimate v1.5 expands hand/body inventory arrays (+20 = +0x14 bytes total),
+    // shifting saveName, spellsLearnt, stats, and worn equipment by +0x14.
     public const uint StatusAddr = 0x80097978u;
+    public const uint DemoModeAddr = 0x80097914u;
     public const uint PlayerStateAddr = 0x80072BD0u;
     public const uint PlayableCharacterAddr = 0x8003C9A0u;
     public const uint CurrentEntityAddr = 0x8006C3B8u;

@@ -192,6 +192,7 @@ namespace RecompOne.SoTN.Android
                 try { AndroidSettings.ApplyAtStartup(); }
                 catch (Exception ex) { Console.Error.WriteLine($"[Android] settings failed to apply: {ex.Message}"); }
 
+                CompanionState.Register();
                 CompanionEquipment.Register();
 
                 var cdPath = Settings.System.DiscPath;

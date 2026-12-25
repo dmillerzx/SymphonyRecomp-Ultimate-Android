@@ -387,6 +387,10 @@ namespace RecompOne.SoTN.Android
                 // OnBeforePresentFrame inside LibEtc.VSync, so the callstack shape here already
                 // matches the one captured at save time; returning from VSync normally lets the
                 // game continue with the restored state.
+                // Clear any pending companion menu automation and immediately refresh
+                // the secondary-display snapshot to match the restored savestate.
+                CompanionEquipment.CancelPending();
+                CompanionState.InvalidateNow();
                 return true;
             }
             catch (Exception ex)
