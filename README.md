@@ -42,7 +42,7 @@
 > * **No Game Assets (Pre-Patched Ultimate v1.5 Disc Required)**: This repository and its releases contain **no game data**. You must supply your own **pre-patched Castlevania: Symphony of the Night (Ultimate v1.5)** `.bin`/`.cue` or `.chd` disc image built using [renanbianchi/sotn-ultimate](https://github.com/renanbianchi/sotn-ultimate) (unpatched vanilla USA dumps are not supported).
 
 > [!TIP]
-> **Save Data & Checksum Verification**: Save files, memory cards, and runtime logs live in `/sdcard/Android/data/com.blacklabelhq.sotn/files/` (back up this folder before uninstalling if a signing key ever rotates). Every release includes a `.sha256` file (`sha256sum -c com.blacklabelhq.sotn-Signed.apk.sha256`).
+> **Save Data & Checksum Verification**: Save files, memory cards, and runtime logs live in `/sdcard/Android/data/com.blacklabelhq.sotn/files/` (back up this folder before uninstalling if a signing key ever rotates). Every release includes a `.sha256` file (`sha256sum -c SymphonyRecomp-Ultimate-v*-Android.apk.sha256`).
 
 <p align="center">
   <img src="docs/assets/icon.png" width="128" height="128" alt="SymphonyRecomp Ultimate Android Icon" /><br>
@@ -72,9 +72,30 @@
 
 ---
 
+### Exact Required Files & Checksums
+
+This port runs **Castlevania: Symphony of the Night Ultimate v1.5** only—unpatched vanilla USA dumps or older v1.4 builds will be rejected at import. Build your Ultimate v1.5 disc offline from your own three Redump source images using `builder.html` from **[renanbianchi/sotn-ultimate Releases](https://github.com/renanbianchi/sotn-ultimate/releases)** (nothing is uploaded).
+
+| Disc / Artifact | Format | Exact Verification | Used For |
+| :--- | :--- | :--- | :--- |
+| **Castlevania: Symphony of the Night (PS1, USA, `SLUS-00067`)** | Redump Track 1 `.bin` | MD5 `acbb3a2e4a8f865f363dc06df147afa2` | Input #1 to `sotn-ultimate` `builder.html` |
+| **Akumajou Dracula X: Gekka no Yasoukyoku (Saturn, JP, `T-9527G` v1.400)** | Redump Track 1 `.bin` | MD5 `32f037579707e192320db6e8f24ef571` *(204,813 sectors)* | Input #2 to `sotn-ultimate` `builder.html` |
+| **Castlevania: The Dracula X Chronicles (PSP, USA, `ULUS-10277`)** | `.iso` | MD5 `9734bc89f4956324c28df897e25f1a71` *(542,656 sectors)* | Input #3 to `sotn-ultimate` `builder.html` |
+| **Patched SOTN Ultimate v1.5 Disc** | `.bin` + `.cue` *(or `.chd`)* | Contains `SLUS_000.67` with `DRA.BIN` entry point `0x800E3008` | Imported into SymphonyRecomp Ultimate Android |
+
+### How to Build Your SOTN Ultimate v1.5 Disc
+
+1. Download the latest **v1.5** release archive from [renanbianchi/sotn-ultimate/releases](https://github.com/renanbianchi/sotn-ultimate/releases) and open `builder.html` in a desktop browser (runs locally in your browser; nothing leaves your PC).
+2. Select your three unmodified Redump source discs from the table above (PS1 USA Track 1 `.bin`, Saturn JP Track 1 `.bin`, and PSP USA `.iso`). Note that translated or pre-patched Saturn/PS1 dumps will fail sector-count validation.
+3. Click build and wait for `builder.html` to verify the finished Ultimate v1.5 `.bin`/`.cue` against the release MD5.
+4. *(Optional)* Convert the resulting `.cue`/`.bin` into a single compressed `.chd` using `chdman createcd` (`.chd` import is supported natively as of `v0.14.17`).
+5. Copy the `.chd` (or both `.bin` and `.cue` files) to your Android device or MicroSD card, then import it in the app below.
+
+---
+
 ### 🎮 Android Quick Start & Hardware Compatibility
 
-1. **Download**: Grab `com.blacklabelhq.sotn-Signed.apk` from [GitHub Releases](https://github.com/dmillerzx/SymphonyRecomp-Ultimate-Android/releases/latest).
+1. **Download**: Grab `SymphonyRecomp-Ultimate-v*-Android.apk` from [GitHub Releases](https://github.com/dmillerzx/SymphonyRecomp-Ultimate-Android/releases/latest).
 2. **Disc Import (In-App Picker)**: On first launch, use **Choose disc folder** (recommended on Android 13+ if `Downloads` hides `.bin`/`.cue`/`.chd` files) or **Choose disc files** to select your **pre-patched Castlevania: Symphony of the Night (Ultimate v1.5)** `.chd` file, or `.cue` and `.bin` files, from anywhere on internal storage or MicroSD. The app copies and indexes them into app-private storage once.
 3. **Recommended Handheld Settings**:
    - **Render scale**: `2x` (default for locked 60 FPS on Snapdragon 865 / Adreno 650; adjustable up to `4x` in the in-game Display menu).
@@ -119,7 +140,7 @@ dotnet publish RecompOne.SoTN.Android.csproj -c Release -p:AndroidPackageFormat=
 
 ## More Android Ports
 
-Check out my other native Android ports on [github.com/dmillerzx](https://github.com/dmillerzx) (**OutRun 2006**, **Castlevania: SotN**, **Diddy Kong Racing**, **Banjo-Kazooie**, **SSX 3**), or track automatic APK updates with [Obtainium-Emulation-Pack](https://github.com/dmillerzx/Obtainium-Emulation-Pack).
+Check out my other native Android ports on [github.com/dmillerzx](https://github.com/dmillerzx) (**OutRun 2006**, **Castlevania: SotN**, **Diddy Kong Racing**, **Banjo-Kazooie**, **SSX 3**, **TimeSplitters Collection**), or track automatic APK updates with [Obtainium-Emulation-Pack](https://github.com/dmillerzx/Obtainium-Emulation-Pack).
 
 ---
 
