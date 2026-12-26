@@ -29,7 +29,7 @@
     <img src="https://img.shields.io/github/downloads/dmillerzx/SymphonyRecomp-Ultimate-Android/total?style=for-the-badge&color=teal" alt="Total Downloads">
   </a>
   <a href="https://github.com/dmillerzx/SymphonyRecomp-Ultimate-Android/actions/workflows/android-ci.yml">
-    <img src="https://img.shields.io/github/actions/workflow/status/dmillerzx/SymphonyRecomp-Ultimate-Android/android-ci.yml?style=for-the-badge&label=Android%20CI" alt="Android CI">
+    <img src="https://img.shields.io/github/actions/workflow/status/dmillerzx/SymphonyRecomp-Ultimate-Android/android-ci.yml?branch=android-port-ultimate&style=for-the-badge&label=Android%20CI" alt="Android CI">
   </a>
 </p>
 
