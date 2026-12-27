@@ -1,0 +1,14 @@
+{
+  "$schema": "https://recompa.app/schema/recompa.json",
+  "format": 1,
+  "kind": "port",
+  "name": "Castlevania: Symphony of the Night Ultimate (Android)",
+  "game": "Castlevania: Symphony of the Night",
+  "original_platform": "ps1",
+  "type": "recomp",
+  "upstream": "https://github.com/sergiomanzur/SymphonyRecomp",
+  "description": "Native Android static recompilation port of Castlevania: Symphony of the Night (Ultimate v1.5). Requires your own pre-patched Ultimate v1.5 BIN/CUE or CHD disc image.",
+  "genres": ["action", "adventure", "platform", "rpg"],
+  "dual_screen": false,
+  "asset_pattern": "^SymphonyRecomp-Ultimate-.*-Android\\.apk$"
+}
