@@ -13,6 +13,7 @@
     <ApplicationDisplayVersion>0.14.17</ApplicationDisplayVersion>
     <AndroidPackageFormat>apk</AndroidPackageFormat>
     <AndroidGenerateAppBundle>false</AndroidGenerateAppBundle>
+    <AndroidZipAlignment>16</AndroidZipAlignment>
     <UseFlagsAttributeForFlags>true</UseFlagsAttributeForFlags>
     <RunAOTCompilation>false</RunAOTCompilation>
     <AndroidEnableProfiledAot>false</AndroidEnableProfiledAot>
@@ -85,4 +86,40 @@
       <Link>mods\%(RecursiveDir)%(Filename)%(Extension)</Link>
     </AndroidAsset>
   </ItemGroup>
+
+  <!-- Android 15+ 16 KB ELF page-size compliance:
+       1. Strip non-Android Linux glibc binaries pulled in transitively from NuGet
+          (Twizzle.ImGui-Bundle.NET libcimgui.so and Ultz.Native.SDL libSDL2-2.0.so;
+          both link libc.so.6 and are never loaded on Android).
+       2. Replace Silk.NET.Windowing.Sdl.aar's NDK r21e 4 KB-aligned libSDL2.so and
+          libmain.so with our NDK r29 16 KB-aligned builds from Android/NativeLibs/. -->
+  <ItemGroup>
+    <_ExcludedNativeLibraries Include="libcimgui" />
+    <_ExcludedNativeLibraries Include="libSDL2-2.0" />
+  </ItemGroup>
+
+  <Target Name="_OverrideSilkNativeLibs16KB"
+          AfterTargets="_GetLibraryImports;_IncludeNativeSystemLibraries"
+          BeforeTargets="_PrepareBuildApk;_BuildApkEmbed">
+    <ItemGroup>
+      <AndroidNativeLibrary Remove="@(AndroidNativeLibrary)"
+                            Condition=" '%(Filename)%(Extension)' == 'libSDL2.so' Or '%(Filename)%(Extension)' == 'libmain.so' Or '%(Filename)%(Extension)' == 'libcimgui.so' Or '%(Filename)%(Extension)' == 'libSDL2-2.0.so' " />
+      <ExtractedNativeLibraryImports Remove="@(ExtractedNativeLibraryImports)"
+                                     Condition=" '%(Filename)%(Extension)' == 'libSDL2.so' Or '%(Filename)%(Extension)' == 'libmain.so' " />
+      <FrameworkNativeLibrary Remove="@(FrameworkNativeLibrary)"
+                              Condition=" '%(Filename)%(Extension)' == 'libcimgui.so' Or '%(Filename)%(Extension)' == 'libSDL2-2.0.so' " />
+      <AndroidNativeLibrary Include="Android\NativeLibs\arm64-v8a\libSDL2.so" Condition="Exists('Android\NativeLibs\arm64-v8a\libSDL2.so')">
+        <Abi>arm64-v8a</Abi>
+      </AndroidNativeLibrary>
+      <AndroidNativeLibrary Include="Android\NativeLibs\arm64-v8a\libmain.so" Condition="Exists('Android\NativeLibs\arm64-v8a\libmain.so')">
+        <Abi>arm64-v8a</Abi>
+      </AndroidNativeLibrary>
+      <AndroidNativeLibrary Include="Android\NativeLibs\x86_64\libSDL2.so" Condition="Exists('Android\NativeLibs\x86_64\libSDL2.so')">
+        <Abi>x86_64</Abi>
+      </AndroidNativeLibrary>
+      <AndroidNativeLibrary Include="Android\NativeLibs\x86_64\libmain.so" Condition="Exists('Android\NativeLibs\x86_64\libmain.so')">
+        <Abi>x86_64</Abi>
+      </AndroidNativeLibrary>
+    </ItemGroup>
+  </Target>
 </Project>
