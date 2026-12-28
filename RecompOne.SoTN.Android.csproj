@@ -10,7 +10,7 @@
     <!-- ApplicationVersion is the integer versionCode Android compares on update, so it only
          ever goes up. ApplicationDisplayVersion is what players see. -->
     <ApplicationVersion>35</ApplicationVersion>
-    <ApplicationDisplayVersion>0.14.18</ApplicationDisplayVersion>
+    <ApplicationDisplayVersion>0.14.19</ApplicationDisplayVersion>
     <AndroidPackageFormat>apk</AndroidPackageFormat>
     <AndroidGenerateAppBundle>false</AndroidGenerateAppBundle>
     <AndroidZipAlignment>16</AndroidZipAlignment>
