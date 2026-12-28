@@ -11,6 +11,9 @@ on:
       - main
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   build-android-runtime:
     name: Build .NET 10 Android Runtime & Recompiler
