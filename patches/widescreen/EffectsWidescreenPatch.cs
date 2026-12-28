@@ -54,7 +54,8 @@ public static partial class WidescreenPatch
         if (OriginalAspect || !DisplayModeHooks.IsStage) return;
         var m = e.Memory;
         if (!string.Equals(StageOverlay(m)?.Name, "no1", StringComparison.OrdinalIgnoreCase)) return;
-        uint fn = StageSym(m, "func_us_801BA290").Addr;
+        uint fn = StageSym(m, "func_801BA2F4").Addr;
+        if (fn == 0) fn = StageSym(m, "func_us_801BA290").Addr;
         if (fn == 0) return;
         for (int i = StageEntityStart; i < TotalEntityCount; i++)
         {
@@ -770,15 +771,15 @@ public static partial class WidescreenPatch
         c.FP = c.FP + 0x1u;
         c.At = 0x801C0000u;
         c.At = c.At + c.S1;
-        m.WriteU16((c.At + 0x1BC8u), (ushort)c.S0);
+        m.WriteU16((c.At + 0x2D4Cu), (ushort)c.S0);
         c.At = 0x801C0000u;
         c.At = c.At + c.S1;
-        m.WriteU16((c.At + 0x1BCCu), (ushort)c.V0);
+        m.WriteU16((c.At + 0x2D50u), (ushort)c.V0);
         c.V0 = c.LO;
         c.V0 = (uint)((int)c.V0 >> 12);
         c.At = 0x801C0000u;
         c.At = c.At + c.S1;
-        m.WriteU16((c.At + 0x1BCAu), (ushort)c.V0);
+        m.WriteU16((c.At + 0x2D4Eu), (ushort)c.V0);
         c.V0 = (int)c.FP < 16 ? 1u : 0u;
         if (c.V0 != 0u) {
             c.S1 = c.S1 + 0x8u;
@@ -788,7 +789,7 @@ public static partial class WidescreenPatch
         c.S7 = c.S7 + 0x1Cu;
         c.At = 0x801C0000u;
         c.At = c.At + c.S4;
-        m.WriteU8((c.At + 0x23C8u), (byte)c.S6);
+        m.WriteU8((c.At + 0x354Cu), (byte)c.S6);
         c.S6 = c.S6 + 0x28u;
         c.V0 = c.S6 & 0x00FFu;
         c.T3 = m.ReadU16((c.SP + 0xC8u));
@@ -1090,7 +1091,7 @@ public static partial class WidescreenPatch
         c.A0 = 0x1F800000u;
         c.A0 = c.A0 | 0x0003u;
         c.A1 = 0x801C0000u;
-        c.A1 = c.A1 + 0x23C8u;
+        c.A1 = c.A1 + 0x354Cu;
         L801BE7A0: ;
         c.V1 = c.FP & 0x0001u;
         c.V1 = c.V1 << 1;
@@ -1149,7 +1150,7 @@ public static partial class WidescreenPatch
         c.A2 = c.A2 + 0x4u;
         c.FP = 0u + 0u;
         c.T0 = 0x801C0000u;
-        c.T0 = c.T0 + 0x1BC8u;
+        c.T0 = c.T0 + 0x2D4Cu;
         c.T2 = c.T0 + 0x80u;
         c.S0 = m.ReadU32((c.S3 + 0x7Cu));
         c.T1 = 0u | 0x0004u;
@@ -1369,18 +1370,18 @@ public static partial class WidescreenPatch
             goto L801AB5D0;
         }
         c.V0 = c.V1 << 2;
-        c.At = 0x801A0000u;
+        c.At = 0x801B0000u;
         c.At = c.At + c.V0;
-        c.V0 = m.ReadU32((c.At + 0x7AE0u));
+        c.V0 = m.ReadU32((c.At - 0x7F04u));
         switch (c.V0)
         {
-            case 0x801AB104u: goto L801AB104;
-            case 0x801AB20Cu: goto L801AB20C;
-            case 0x801AB268u: goto L801AB268;
-            case 0x801AB2ECu: goto L801AB2EC;
-            case 0x801AB344u: goto L801AB344;
-            case 0x801AB3D4u: goto L801AB3D4;
-            case 0x801AB4E4u: goto L801AB4E4;
+            case 0x801AC170u: goto L801AB104;
+            case 0x801AC278u: goto L801AB20C;
+            case 0x801AC2D4u: goto L801AB268;
+            case 0x801AC358u: goto L801AB2EC;
+            case 0x801AC3B0u: goto L801AB344;
+            case 0x801AC440u: goto L801AB3D4;
+            case 0x801AC550u: goto L801AB4E4;
             default: Dispatcher.Call(c, m, c.V0); return;
         }
         L801AB104: ;
@@ -1893,7 +1894,7 @@ public static partial class WidescreenPatch
         c.A0 = c.A0 + 0x1224u;
         c.A1 = c.S0 + 0u;
         c.RA = 0x801B93C8u;
-        Dispatcher.Call(c, m, 0x801C4D94u);
+        SoTN_no3.AnimateEntity_no3(c, m);
         c.V0 = 0x6BCA0000u;
         c.A0 = 0x80070000u;
         c.A0 = (uint)(short)m.ReadU16((c.A0 + 0x308Eu));

@@ -22,7 +22,11 @@ public static partial class WidescreenPatch
     public static bool SetTitleDisplayBuffer256Wide(CpuContext c, IMemory m) => Wide(SetTitleDisplayBuffer256, c, m);
     public static bool InitFadeWide(CpuContext c, IMemory m) => Wide(InitFade, c, m);
     public static bool SetFadeWidthWide(CpuContext c, IMemory m) => Wide(SetFadeWidth, c, m);
-    public static bool VortexWideHook(CpuContext c, IMemory m) => Wide(VortexWide, c, m);
+    public static bool VortexWideHook(CpuContext c, IMemory m)
+    {
+        MarkVortexUp(c, m);
+        return Wide(VortexWide, c, m);
+    }
     public static bool CloudsWideHook(CpuContext c, IMemory m) => Wide(CloudsWide, c, m);
     public static bool TitleFadeoutWideHook(CpuContext c, IMemory m) => Wide(TitleFadeoutWide, c, m);
     public static bool TransparentWaterWide_no3Hook(CpuContext c, IMemory m) => Wide(TransparentWaterWide_no3, c, m);
