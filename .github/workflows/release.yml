@@ -155,6 +155,7 @@ jobs:
           if [ ! -s release_notes.md ]; then
             echo "See CHANGELOG.md for the changes in this release." > release_notes.md
           fi
+          printf '\n---\nFree and open source. If this port saved you some tinkering, optional tips go toward AI dev usage and extra Mali/Snapdragon test devices via [GitHub Sponsors](https://github.com/sponsors/dmillerzx), [Ko-fi](https://ko-fi.com/dmillerzx), or [Buy Me a Coffee](https://buymeacoffee.com/dmillerzx).\n' >> release_notes.md
 
       - name: Create GitHub release
         uses: softprops/action-gh-release@v2
