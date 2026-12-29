@@ -1605,26 +1605,35 @@ namespace RecompOne.SoTN.Android
         /// </summary>
         private bool EnsureDiscReady()
         {
-            if (ResolveDisc()) return true;
+            if (ResolveDisc(out string? err)) return true;
 
-            Console.WriteLine("[Android] No disc found; asking the player for one.");
-            RunOnUiThread(() => ShowDiscSetup());
+            Console.WriteLine(err != null
+                ? $"[Android] Saved disc rejected: {err}"
+                : "[Android] No disc found; asking the player for one.");
+            RunOnUiThread(() => ShowDiscSetup(err));
             _discGate.Wait();
-            return ResolveDisc();
+            return ResolveDisc(out _);
         }
 
         /// <summary>
         /// Points CdPath at a usable disc if one can be found, and reports whether it managed to.
-        /// Kept cheap - it only confirms the .chd, or the cue and its tracks, are present, since parsing the
-        /// ISO on every launch would add a visible pause before the splash.
+        /// Validates the saved disc's DRA.BIN entry so upgrading from Ultimate v1.5 to v1.6
+        /// automatically switches to a v1.6 disc in the folder or opens the Android disc picker
+        /// with an explanation instead of stalling on the desktop ImGui validator.
         /// </summary>
-        private bool ResolveDisc()
+        private bool ResolveDisc(out string? savedError)
         {
+            savedError = null;
             try
             {
                 Settings.EnsureLoaded();
 
-                if (DiscImporter.LooksComplete(Settings.System.DiscPath ?? "")) return true;
+                string saved = Settings.System.DiscPath ?? "";
+                if (DiscImporter.LooksComplete(saved))
+                {
+                    savedError = DiscImporter.Validate(saved);
+                    if (savedError == null) return true;
+                }
 
                 if (Intent?.GetBooleanExtra("isolated_test", false) == true) return false;
 
@@ -1633,6 +1642,7 @@ namespace RecompOne.SoTN.Android
                     Settings.System.DiscPath = found;
                     Settings.Save();
                     Console.WriteLine($"[Android] Using disc: {found}");
+                    savedError = null;
                     return true;
                 }
             }
