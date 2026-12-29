@@ -153,7 +153,7 @@
     {
       "address": "0x8019F714",
       "name": "func_8019F714",
-      "size": 864
+      "size": 2244
     },
     {
       "address": "0x8019FA74",
@@ -208,7 +208,7 @@
     {
       "address": "0x801A0954",
       "name": "func_801A0954",
-      "size": 4312
+      "size": 5204
     },
     {
       "address": "0x801A1A2C",
@@ -548,212 +548,218 @@
     {
       "address": "0x801A6C60",
       "name": "RBO2_EntityPrizeDrop",
-      "size": 2224
+      "size": 4176
     },
     {
-      "address": "0x801A7510",
+      "address": "0x801A7528",
       "name": "RBO2_EntityExplosion",
       "size": 252
     },
     {
-      "address": "0x801A760C",
+      "address": "0x801A7624",
       "name": "RBO2_BlinkItem",
       "size": 164
     },
     {
-      "address": "0x801A76B0",
+      "address": "0x801A76C8",
       "name": "RBO2_EntityEquipItemDrop",
       "size": 1512
     },
     {
-      "address": "0x801A7C98",
+      "address": "0x801A7CB0",
       "name": "RBO2_BlitChar",
       "size": 688
     },
     {
-      "address": "0x801A7F48",
-      "name": "func_801A7F48",
-      "size": 2768
+      "address": "0x801A7F60",
+      "name": "func_801A7F60",
+      "size": 4424
     },
     {
-      "address": "0x801A8A18",
-      "name": "func_801A8A18",
+      "address": "0x801A8A30",
+      "name": "func_801A8A30",
       "size": 284
     },
     {
-      "address": "0x801A8B34",
+      "address": "0x801A8B4C",
       "name": "RBO2_EntityMessageBox",
       "size": 1372
     },
     {
-      "address": "0x801A9090",
+      "address": "0x801A90A8",
       "name": "RBO2_CheckColliderOffsets",
       "size": 240
     },
     {
-      "address": "0x801A9180",
-      "name": "func_801A9180",
+      "address": "0x801A9198",
+      "name": "func_801A9198",
       "size": 272
     },
     {
-      "address": "0x801A9290",
+      "address": "0x801A92A8",
       "name": "RBO2_EntityExplosionVariantsSpawner",
       "size": 304
     },
     {
-      "address": "0x801A93C0",
+      "address": "0x801A93D8",
       "name": "RBO2_EntityGreyPuffSpawner",
       "size": 232
     },
     {
-      "address": "0x801A94A8",
+      "address": "0x801A94C0",
       "name": "RBO2_EntityExplosionVariants",
       "size": 240
     },
     {
-      "address": "0x801A9598",
+      "address": "0x801A95B0",
       "name": "RBO2_EntityGreyPuff",
       "size": 244
     },
     {
-      "address": "0x801A968C",
+      "address": "0x801A96A4",
       "name": "RBO2_EntityOlroxDrool",
       "size": 560
     },
     {
-      "address": "0x801A98BC",
+      "address": "0x801A98D4",
       "name": "RBO2_UnkCollisionFunc5",
       "size": 252
     },
     {
-      "address": "0x801A99B8",
+      "address": "0x801A99D0",
       "name": "RBO2_UnkCollisionFunc4",
       "size": 1408
     },
     {
-      "address": "0x801A9F38",
+      "address": "0x801A9F50",
       "name": "RBO2_EntityIntenseExplosion",
       "size": 256
     },
     {
-      "address": "0x801AA038",
+      "address": "0x801AA050",
       "name": "RBO2_InitializeUnkEntity",
       "size": 204
     },
     {
-      "address": "0x801AA104",
+      "address": "0x801AA11C",
       "name": "RBO2_MakeEntityFromId",
       "size": 200
     },
     {
-      "address": "0x801AA1CC",
+      "address": "0x801AA1E4",
       "name": "RBO2_MakeExplosions",
       "size": 184
     },
     {
-      "address": "0x801AA284",
+      "address": "0x801AA29C",
       "name": "RBO2_EntityBigRedFireball",
       "size": 472
     },
     {
-      "address": "0x801AA45C",
+      "address": "0x801AA474",
       "name": "RBO2_UnkRecursivePrimFunc1",
       "size": 1504
     },
     {
-      "address": "0x801AAA3C",
+      "address": "0x801AAA54",
       "name": "RBO2_UnkRecursivePrimFunc2",
       "size": 1792
     },
     {
-      "address": "0x801AB13C",
+      "address": "0x801AB154",
       "name": "RBO2_ClutLerp",
       "size": 504
     },
     {
-      "address": "0x801AB334",
+      "address": "0x801AB34C",
       "name": "RBO2_PlaySfxPositional",
       "size": 248
     },
     {
-      "address": "0x801AB42C",
+      "address": "0x801AB444",
       "name": "RBO2_StageNamePopupDissolver",
       "size": 464
     },
     {
-      "address": "0x801AB5FC",
+      "address": "0x801AB614",
       "name": "RBO2_EntityStageNamePopup",
-      "size": 3204
+      "size": 3256
     },
     {
-      "address": "0x801AC280",
+      "address": "0x801AC2CC",
       "name": "RBO2_EntitySoulStealOrb",
       "size": 916
     },
     {
-      "address": "0x801AC614",
+      "address": "0x801AC660",
       "name": "RBO2_EntityEnemyBlood",
       "size": 1200
     },
     {
-      "address": "0x801ACAC4",
+      "address": "0x801ACB10",
       "name": "RBO2_EntityRoomForeground",
       "size": 236
     },
     {
-      "address": "0x801ACBB0",
+      "address": "0x801ACBFC",
       "name": "BottomCornerText",
       "size": 816
     },
     {
-      "address": "0x801ACEE0",
+      "address": "0x801ACF2C",
       "name": "RBO2_UnkPrimHelper",
       "size": 1000
     },
     {
-      "address": "0x801AD2C8",
+      "address": "0x801AD314",
       "name": "RBO2_UpdateAnimation",
       "size": 336
     },
     {
-      "address": "0x801AD418",
+      "address": "0x801AD464",
       "name": "RBO2_FindFirstUnkPrim",
       "size": 48
     },
     {
-      "address": "0x801AD448",
-      "name": "func_801AD448",
+      "address": "0x801AD494",
+      "name": "func_801AD494",
       "size": 124
     },
     {
-      "address": "0x801AD4C4",
+      "address": "0x801AD510",
       "name": "RBO2_PrimToggleVisibility",
       "size": 136
     },
     {
-      "address": "0x801AD54C",
+      "address": "0x801AD598",
       "name": "RBO2_PrimResetNext",
       "size": 224
     },
     {
-      "address": "0x801AD62C",
+      "address": "0x801AD678",
       "name": "RBO2_UnkPolyFunc2",
       "size": 84
     },
     {
-      "address": "0x801AD680",
-      "name": "func_801AD680",
+      "address": "0x801AD6CC",
+      "name": "func_801AD6CC",
       "size": 44
     },
     {
-      "address": "0x801AD6AC",
+      "address": "0x801AD6F8",
       "name": "RBO2_PrimDecreaseBrightness",
       "size": 100
     },
     {
-      "address": "0x801AD710",
-      "name": "RBO2_EntityLifeUpSpawn",
-      "size": 2228
+      "address": "0x801AD75C",
+      "name": "func_801AD75C",
+      "size": 620
+    },
+    {
+      "address": "0x801AD9C8",
+      "name": "func_801AD9C8",
+      "size": 1836
     }
-  ]
+  ],
+  "labels": []
 }

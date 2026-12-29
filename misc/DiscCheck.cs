@@ -64,11 +64,13 @@ public static class DiscCheck
                     if (sector.Length >= 4)
                     {
                         uint entry = System.Buffers.Binary.BinaryPrimitives.ReadUInt32LittleEndian(sector.AsSpan(0, 4));
-                        if (entry != 0x800E3008u)
+                        if (entry != 0x800E2EE0u)
                         {
-                            return entry == 0x800E3988u
-                                ? "Unpatched vanilla USA disc detected. This build requires Castlevania: Symphony of the Night (Ultimate v1.5) (.bin/.cue or .chd)."
-                                : $"Incompatible DRA.BIN entry (0x{entry:X8}). This build requires Castlevania: Symphony of the Night (Ultimate v1.5) (.bin/.cue or .chd).";
+                            if (entry == 0x800E3988u)
+                                return "Unpatched vanilla USA disc detected. This build requires Castlevania: Symphony of the Night (Ultimate v1.6) (.bin/.cue or .chd).";
+                            if (entry == 0x800E3008u)
+                                return "SotN Ultimate v1.5 disc detected. This build requires Castlevania: Symphony of the Night (Ultimate v1.6) (.bin/.cue or .chd).";
+                            return $"Incompatible DRA.BIN entry (0x{entry:X8}). This build requires Castlevania: Symphony of the Night (Ultimate v1.6) (.bin/.cue or .chd).";
                         }
                     }
                 }

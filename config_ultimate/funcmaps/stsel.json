@@ -8,7 +8,32 @@
     {
       "address": "0x801800F0",
       "name": "func_801800F0",
-      "size": 56
+      "size": 8
+    },
+    {
+      "address": "0x801800F8",
+      "name": "func_801800F8",
+      "size": 8
+    },
+    {
+      "address": "0x80180100",
+      "name": "func_80180100",
+      "size": 8
+    },
+    {
+      "address": "0x80180108",
+      "name": "func_80180108",
+      "size": 16
+    },
+    {
+      "address": "0x80180118",
+      "name": "func_80180118",
+      "size": 8
+    },
+    {
+      "address": "0x80180120",
+      "name": "func_80180120",
+      "size": 8
     },
     {
       "address": "0x801817C4",
@@ -23,7 +48,12 @@
     {
       "address": "0x80182DE8",
       "name": "func_80182DE8",
-      "size": 184
+      "size": 16
+    },
+    {
+      "address": "0x80182DF8",
+      "name": "func_80182DF8",
+      "size": 168
     },
     {
       "address": "0x80183A48",
@@ -78,7 +108,12 @@
     {
       "address": "0x8018CAF4",
       "name": "func_8018CAF4",
-      "size": 20
+      "size": 8
+    },
+    {
+      "address": "0x8018CAFC",
+      "name": "func_8018CAFC",
+      "size": 12
     },
     {
       "address": "0x8018CB58",
@@ -143,1067 +178,1083 @@
     {
       "address": "0x801A6DB8",
       "name": "func_801A6DB8",
-      "size": 16
+      "size": 8
     },
     {
-      "address": "0x801B2028",
+      "address": "0x801A6DC0",
+      "name": "func_801A6DC0",
+      "size": 8
+    },
+    {
+      "address": "0x801B1B40",
       "name": "SetupFileChoose",
       "size": 60
     },
     {
-      "address": "0x801B2064",
-      "name": "func_801B2064",
+      "address": "0x801B1B7C",
+      "name": "func_801B1B7C",
       "size": 240
     },
     {
-      "address": "0x801B2154",
-      "name": "func_801B2154",
+      "address": "0x801B1C6C",
+      "name": "func_801B1C6C",
       "size": 68
     },
     {
-      "address": "0x801B2198",
+      "address": "0x801B1CB0",
       "name": "InitMainMenuUI",
       "size": 2680
     },
     {
-      "address": "0x801B2C10",
-      "name": "func_801B2C10",
+      "address": "0x801B2728",
+      "name": "func_801B2728",
       "size": 88
     },
     {
-      "address": "0x801B2C68",
+      "address": "0x801B2780",
       "name": "MenuHideAllGfx",
       "size": 64
     },
     {
-      "address": "0x801B2CA8",
+      "address": "0x801B27C0",
       "name": "InitMainMenuBackgroundAndFadeMask",
       "size": 384
     },
     {
-      "address": "0x801B2E28",
+      "address": "0x801B2940",
       "name": "MainMenuFadeIn",
       "size": 196
     },
     {
-      "address": "0x801B2EEC",
-      "name": "func_801B2EEC",
+      "address": "0x801B2A04",
+      "name": "func_801B2A04",
       "size": 188
     },
     {
-      "address": "0x801B2FA8",
-      "name": "func_801B2FA8",
+      "address": "0x801B2AC0",
+      "name": "func_801B2AC0",
       "size": 64
     },
     {
-      "address": "0x801B2FE8",
-      "name": "func_801B2FE8",
-      "size": 400
+      "address": "0x801B2B00",
+      "name": "func_801B2B00",
+      "size": 296
     },
     {
-      "address": "0x801B3178",
+      "address": "0x801B2C28",
       "name": "PrintFileSelectPlaceName",
       "size": 156
     },
     {
-      "address": "0x801B3214",
-      "name": "func_801B3214",
+      "address": "0x801B2CC4",
+      "name": "func_801B2CC4",
       "size": 72
     },
     {
-      "address": "0x801B325C",
-      "name": "func_801B325C",
+      "address": "0x801B2D0C",
+      "name": "func_801B2D0C",
       "size": 72
     },
     {
-      "address": "0x801B32A4",
+      "address": "0x801B2D54",
       "name": "DrawNavigationTips",
       "size": 560
     },
     {
-      "address": "0x801B34D4",
-      "name": "func_801B34D4",
+      "address": "0x801B2F84",
+      "name": "func_801B2F84",
       "size": 204
     },
     {
-      "address": "0x801B35A0",
-      "name": "func_801B35A0",
+      "address": "0x801B3050",
+      "name": "func_801B3050",
       "size": 344
     },
     {
-      "address": "0x801B36F8",
-      "name": "func_801B36F8",
+      "address": "0x801B31A8",
+      "name": "func_801B31A8",
       "size": 240
     },
     {
-      "address": "0x801B37E8",
-      "name": "func_801B37E8",
-      "size": 288
+      "address": "0x801B3298",
+      "name": "func_801B3298",
+      "size": 180
     },
     {
-      "address": "0x801B3908",
-      "name": "func_801B3908",
+      "address": "0x801B334C",
+      "name": "func_801B334C",
       "size": 140
     },
     {
-      "address": "0x801B3994",
-      "name": "func_801B3994",
+      "address": "0x801B33D8",
+      "name": "func_801B33D8",
       "size": 588
     },
     {
-      "address": "0x801B3BE0",
-      "name": "func_801B3BE0",
+      "address": "0x801B3624",
+      "name": "func_801B3624",
       "size": 80
     },
     {
-      "address": "0x801B3C30",
-      "name": "func_801B3C30",
+      "address": "0x801B3674",
+      "name": "func_801B3674",
       "size": 336
+    },
+    {
+      "address": "0x801B37C4",
+      "name": "func_801B37C4",
+      "size": 140
+    },
+    {
+      "address": "0x801B3850",
+      "name": "func_801B3850",
+      "size": 512
+    },
+    {
+      "address": "0x801B3A50",
+      "name": "func_801B3A50",
+      "size": 308
+    },
+    {
+      "address": "0x801B3B84",
+      "name": "func_801B3B84",
+      "size": 240
+    },
+    {
+      "address": "0x801B3C74",
+      "name": "func_801B3C74",
+      "size": 268
     },
     {
       "address": "0x801B3D80",
       "name": "func_801B3D80",
-      "size": 140
-    },
-    {
-      "address": "0x801B3E0C",
-      "name": "func_801B3E0C",
-      "size": 512
-    },
-    {
-      "address": "0x801B400C",
-      "name": "func_801B400C",
-      "size": 308
-    },
-    {
-      "address": "0x801B4140",
-      "name": "func_801B4140",
-      "size": 240
-    },
-    {
-      "address": "0x801B4230",
-      "name": "func_801B4230",
-      "size": 268
-    },
-    {
-      "address": "0x801B433C",
-      "name": "func_801B433C",
       "size": 216
     },
     {
-      "address": "0x801B4414",
-      "name": "func_801B4414",
+      "address": "0x801B3E58",
+      "name": "func_801B3E58",
       "size": 52
     },
     {
-      "address": "0x801B4448",
-      "name": "func_801B4448",
+      "address": "0x801B3E8C",
+      "name": "func_801B3E8C",
       "size": 360
     },
     {
-      "address": "0x801B45B0",
-      "name": "func_801B45B0",
+      "address": "0x801B3FF4",
+      "name": "func_801B3FF4",
       "size": 172
     },
     {
-      "address": "0x801B465C",
-      "name": "func_801B465C",
+      "address": "0x801B40A0",
+      "name": "func_801B40A0",
       "size": 544
     },
     {
-      "address": "0x801B487C",
-      "name": "func_801B487C",
+      "address": "0x801B42C0",
+      "name": "func_801B42C0",
       "size": 92
     },
     {
-      "address": "0x801B48D8",
-      "name": "func_801B48D8",
+      "address": "0x801B431C",
+      "name": "func_801B431C",
       "size": 520
     },
     {
-      "address": "0x801B4AE0",
-      "name": "func_801B4AE0",
+      "address": "0x801B4524",
+      "name": "func_801B4524",
       "size": 188
     },
     {
-      "address": "0x801B4B9C",
-      "name": "func_801B4B9C",
+      "address": "0x801B45E0",
+      "name": "func_801B45E0",
       "size": 48
     },
     {
-      "address": "0x801B4BCC",
-      "name": "func_801B4BCC",
+      "address": "0x801B4610",
+      "name": "func_801B4610",
       "size": 340
     },
     {
-      "address": "0x801B4D20",
-      "name": "func_801B4D20",
+      "address": "0x801B4764",
+      "name": "func_801B4764",
       "size": 136
     },
     {
-      "address": "0x801B4DA8",
-      "name": "func_801B4DA8",
+      "address": "0x801B47EC",
+      "name": "func_801B47EC",
       "size": 208
     },
     {
-      "address": "0x801B4E78",
-      "name": "func_801B4E78",
-      "size": 644
+      "address": "0x801B48BC",
+      "name": "func_801B48BC",
+      "size": 728
     },
     {
-      "address": "0x801B50FC",
-      "name": "func_801B50FC",
+      "address": "0x801B4B94",
+      "name": "func_801B4B94",
       "size": 52
     },
     {
-      "address": "0x801B5130",
-      "name": "func_801B5130",
-      "size": 764
+      "address": "0x801B4BC8",
+      "name": "func_801B4BC8",
+      "size": 860
     },
     {
-      "address": "0x801B542C",
-      "name": "func_801B542C",
+      "address": "0x801B4F24",
+      "name": "func_801B4F24",
       "size": 648
     },
     {
-      "address": "0x801B56B4",
-      "name": "func_801B56B4",
+      "address": "0x801B51AC",
+      "name": "func_801B51AC",
       "size": 184
     },
     {
-      "address": "0x801B576C",
-      "name": "func_801B576C",
-      "size": 1736
+      "address": "0x801B5264",
+      "name": "func_801B5264",
+      "size": 2064
     },
     {
-      "address": "0x801B5E34",
-      "name": "func_801B5E34",
+      "address": "0x801B5A74",
+      "name": "func_801B5A74",
       "size": 56
     },
     {
-      "address": "0x801B5E6C",
-      "name": "func_801B5E6C",
+      "address": "0x801B5AAC",
+      "name": "func_801B5AAC",
+      "size": 104
+    },
+    {
+      "address": "0x801B5B14",
+      "name": "func_801B5B14",
       "size": 100
     },
     {
-      "address": "0x801B5ED0",
-      "name": "func_801B5ED0",
-      "size": 100
-    },
-    {
-      "address": "0x801B5F34",
-      "name": "func_801B5F34",
+      "address": "0x801B5B78",
+      "name": "func_801B5B78",
       "size": 76
     },
     {
-      "address": "0x801B5F80",
-      "name": "func_801B5F80",
+      "address": "0x801B5BC4",
+      "name": "func_801B5BC4",
       "size": 1052
     },
     {
-      "address": "0x801B639C",
-      "name": "func_801B639C",
+      "address": "0x801B5FE0",
+      "name": "func_801B5FE0",
       "size": 200
     },
     {
-      "address": "0x801B6464",
-      "name": "func_801B6464",
+      "address": "0x801B60A8",
+      "name": "func_801B60A8",
       "size": 684
     },
     {
-      "address": "0x801B6710",
-      "name": "func_801B6710",
+      "address": "0x801B6354",
+      "name": "func_801B6354",
+      "size": 84
+    },
+    {
+      "address": "0x801B63A8",
+      "name": "func_801B63A8",
       "size": 476
     },
     {
-      "address": "0x801B68EC",
+      "address": "0x801B6584",
       "name": "UpdateNameEntry",
       "size": 724
     },
     {
-      "address": "0x801B6BC0",
+      "address": "0x801B6858",
       "name": "UpdateFileSelect",
       "size": 856
     },
     {
-      "address": "0x801B6F18",
-      "name": "func_801B6F18",
+      "address": "0x801B6BB0",
+      "name": "func_801B6BB0",
       "size": 1852
     },
     {
-      "address": "0x801B7654",
-      "name": "func_801B7654",
+      "address": "0x801B72EC",
+      "name": "func_801B72EC",
       "size": 728
     },
     {
-      "address": "0x801B792C",
-      "name": "func_801B792C",
+      "address": "0x801B75C4",
+      "name": "func_801B75C4",
       "size": 260
     },
     {
-      "address": "0x801B7A30",
-      "name": "func_801B7A30",
+      "address": "0x801B76C8",
+      "name": "func_801B76C8",
       "size": 232
     },
     {
-      "address": "0x801B7B18",
+      "address": "0x801B77B0",
       "name": "SelectMainMenuOption",
       "size": 300
     },
     {
-      "address": "0x801B7C44",
-      "name": "func_801B7C44",
+      "address": "0x801B78DC",
+      "name": "func_801B78DC",
       "size": 168
     },
     {
-      "address": "0x801B7CEC",
+      "address": "0x801B7984",
       "name": "CheckIfMemcardsCanBeUsed",
       "size": 300
     },
     {
-      "address": "0x801B7E18",
-      "name": "func_801B7E18",
+      "address": "0x801B7AB0",
+      "name": "func_801B7AB0",
       "size": 100
     },
     {
-      "address": "0x801B7E7C",
+      "address": "0x801B7B14",
       "name": "SEL_Update",
       "size": 10812
     },
     {
-      "address": "0x801BA8B8",
-      "name": "func_801BA8B8",
+      "address": "0x801BA550",
+      "name": "func_801BA550",
       "size": 260
     },
     {
-      "address": "0x801BA9BC",
+      "address": "0x801BA654",
       "name": "SetGameState",
       "size": 40
     },
     {
-      "address": "0x801BA9E4",
+      "address": "0x801BA67C",
       "name": "SEL_ClearBackbuffer",
       "size": 48
     },
     {
-      "address": "0x801BAA14",
+      "address": "0x801BA6AC",
       "name": "SetDisplayBufferColorsToBlack",
       "size": 56
     },
     {
-      "address": "0x801BAA4C",
-      "name": "func_801BAA4C",
+      "address": "0x801BA6E4",
+      "name": "func_801BA6E4",
       "size": 152
     },
     {
-      "address": "0x801BAAE4",
-      "name": "func_801BAAE4",
+      "address": "0x801BA77C",
+      "name": "func_801BA77C",
       "size": 164
     },
     {
-      "address": "0x801BAB88",
+      "address": "0x801BA820",
       "name": "SetTitleDisplayBuffer",
       "size": 240
     },
     {
-      "address": "0x801BAC78",
+      "address": "0x801BA910",
       "name": "SetTitleDisplayBuffer256",
       "size": 240
     },
     {
-      "address": "0x801BAD68",
+      "address": "0x801BAA00",
       "name": "SetPrimVertexGrey",
       "size": 132
     },
     {
-      "address": "0x801BADEC",
+      "address": "0x801BAA84",
       "name": "SetPrimGrey",
       "size": 108
     },
     {
-      "address": "0x801BAE58",
-      "name": "func_801BAE58",
+      "address": "0x801BAAF0",
+      "name": "func_801BAAF0",
       "size": 32
     },
     {
-      "address": "0x801BAE78",
-      "name": "func_801BAE78",
+      "address": "0x801BAB10",
+      "name": "func_801BAB10",
       "size": 32
     },
     {
-      "address": "0x801BAE98",
+      "address": "0x801BAB30",
       "name": "SEL_InitClutIndices",
       "size": 296
     },
     {
-      "address": "0x801BAFC0",
-      "name": "func_801BAFC0",
+      "address": "0x801BAC58",
+      "name": "func_801BAC58",
       "size": 36
     },
     {
-      "address": "0x801BAFE4",
-      "name": "func_801BAFE4",
+      "address": "0x801BAC7C",
+      "name": "func_801BAC7C",
       "size": 64
     },
     {
-      "address": "0x801BB024",
-      "name": "func_801BB024",
+      "address": "0x801BACBC",
+      "name": "func_801BACBC",
       "size": 24
     },
     {
-      "address": "0x801BB03C",
-      "name": "func_801BB03C",
+      "address": "0x801BACD4",
+      "name": "func_801BACD4",
       "size": 140
     },
     {
-      "address": "0x801BB0C8",
-      "name": "func_801BB0C8",
+      "address": "0x801BAD60",
+      "name": "func_801BAD60",
       "size": 304
     },
     {
-      "address": "0x801BB1F8",
-      "name": "func_801BB1F8",
+      "address": "0x801BAE90",
+      "name": "func_801BAE90",
       "size": 900
     },
     {
-      "address": "0x801BB57C",
-      "name": "func_801BB57C",
+      "address": "0x801BB214",
+      "name": "func_801BB214",
       "size": 108
     },
     {
-      "address": "0x801BB5E8",
-      "name": "func_801BB5E8",
+      "address": "0x801BB280",
+      "name": "func_801BB280",
       "size": 108
     },
     {
-      "address": "0x801BB654",
-      "name": "func_801BB654",
+      "address": "0x801BB2EC",
+      "name": "func_801BB2EC",
       "size": 56
     },
     {
-      "address": "0x801BB68C",
-      "name": "func_801BB68C",
+      "address": "0x801BB324",
+      "name": "func_801BB324",
       "size": 56
     },
     {
-      "address": "0x801BB6C4",
-      "name": "func_801BB6C4",
+      "address": "0x801BB35C",
+      "name": "func_801BB35C",
       "size": 52
     },
     {
-      "address": "0x801BB6F8",
-      "name": "func_801BB6F8",
+      "address": "0x801BB390",
+      "name": "func_801BB390",
       "size": 52
     },
     {
-      "address": "0x801BB72C",
-      "name": "func_801BB72C",
+      "address": "0x801BB3C4",
+      "name": "func_801BB3C4",
       "size": 52
     },
     {
-      "address": "0x801BB760",
+      "address": "0x801BB3F8",
       "name": "SetPrimRect",
       "size": 48
     },
     {
-      "address": "0x801BB790",
+      "address": "0x801BB428",
       "name": "SetTexturedPrimRect",
       "size": 96
     },
     {
-      "address": "0x801BB7F0",
-      "name": "func_801BB7F0",
+      "address": "0x801BB488",
+      "name": "func_801BB488",
       "size": 168
     },
     {
-      "address": "0x801BB898",
-      "name": "func_801BB898",
+      "address": "0x801BB530",
+      "name": "func_801BB530",
       "size": 300
     },
     {
-      "address": "0x801BB9C4",
-      "name": "func_801BB9C4",
+      "address": "0x801BB65C",
+      "name": "func_801BB65C",
       "size": 176
     },
     {
-      "address": "0x801BBA74",
-      "name": "func_801BBA74",
+      "address": "0x801BB70C",
+      "name": "func_801BB70C",
       "size": 60
     },
     {
-      "address": "0x801BBAB0",
+      "address": "0x801BB748",
       "name": "DrawString16x16",
       "size": 220
     },
     {
-      "address": "0x801BBB8C",
-      "name": "func_801BBB8C",
+      "address": "0x801BB824",
+      "name": "func_801BB824",
       "size": 96
     },
     {
-      "address": "0x801BBBEC",
+      "address": "0x801BB884",
       "name": "DrawImages8x8",
       "size": 124
     },
     {
-      "address": "0x801BBC68",
-      "name": "func_801BBC68",
+      "address": "0x801BB900",
+      "name": "func_801BB900",
       "size": 92
     },
     {
-      "address": "0x801BBCC4",
-      "name": "func_801BBCC4",
+      "address": "0x801BB95C",
+      "name": "func_801BB95C",
       "size": 156
     },
     {
-      "address": "0x801BBD60",
-      "name": "func_801BBD60",
+      "address": "0x801BB9F8",
+      "name": "func_801BB9F8",
       "size": 136
     },
     {
-      "address": "0x801BBDE8",
-      "name": "func_801BBDE8",
+      "address": "0x801BBA80",
+      "name": "func_801BBA80",
       "size": 36
     },
     {
-      "address": "0x801BBE0C",
+      "address": "0x801BBAA4",
       "name": "SEL_DestroyAllPrimitives",
       "size": 80
     },
     {
-      "address": "0x801BBE5C",
-      "name": "func_801BBE5C",
+      "address": "0x801BBAF4",
+      "name": "func_801BBAF4",
       "size": 64
     },
     {
-      "address": "0x801BBE9C",
-      "name": "func_801BBE9C",
+      "address": "0x801BBB34",
+      "name": "func_801BBB34",
       "size": 48
     },
     {
-      "address": "0x801BBECC",
-      "name": "func_801BBECC",
+      "address": "0x801BBB64",
+      "name": "func_801BBB64",
       "size": 8
     },
     {
-      "address": "0x801BBED4",
-      "name": "func_801BBED4",
+      "address": "0x801BBB6C",
+      "name": "func_801BBB6C",
       "size": 8
     },
     {
-      "address": "0x801BBEDC",
-      "name": "func_801BBEDC",
+      "address": "0x801BBB74",
+      "name": "func_801BBB74",
       "size": 8
     },
     {
-      "address": "0x801BBEE4",
-      "name": "func_801BBEE4",
+      "address": "0x801BBB7C",
+      "name": "func_801BBB7C",
       "size": 104
+    },
+    {
+      "address": "0x801BBBE4",
+      "name": "func_801BBBE4",
+      "size": 244
+    },
+    {
+      "address": "0x801BBCD8",
+      "name": "func_801BBCD8",
+      "size": 628
     },
     {
       "address": "0x801BBF4C",
       "name": "func_801BBF4C",
-      "size": 244
-    },
-    {
-      "address": "0x801BC040",
-      "name": "func_801BC040",
-      "size": 560
-    },
-    {
-      "address": "0x801BC270",
-      "name": "func_801BC270",
       "size": 68
     },
     {
-      "address": "0x801BC2B4",
-      "name": "func_801BC2B4",
+      "address": "0x801BBF90",
+      "name": "func_801BBF90",
       "size": 1304
     },
     {
-      "address": "0x801BC7CC",
+      "address": "0x801BC4A8",
       "name": "MemCardSetPort",
       "size": 24
     },
     {
-      "address": "0x801BC7E4",
+      "address": "0x801BC4C0",
       "name": "TryLoadFromMemcard",
       "size": 544
     },
     {
-      "address": "0x801BCA04",
-      "name": "func_801BCA04",
+      "address": "0x801BC6E0",
+      "name": "func_801BC6E0",
       "size": 416
     },
     {
-      "address": "0x801BCBA4",
-      "name": "func_801BCBA4",
+      "address": "0x801BC880",
+      "name": "func_801BC880",
       "size": 64
     },
     {
-      "address": "0x801BCBE4",
-      "name": "func_801BCBE4",
+      "address": "0x801BC8C0",
+      "name": "func_801BC8C0",
       "size": 944
     },
     {
-      "address": "0x801BCF94",
-      "name": "func_801BCF94",
+      "address": "0x801BCC70",
+      "name": "func_801BCC70",
       "size": 24
     },
     {
-      "address": "0x801BCFAC",
-      "name": "func_801BCFAC",
+      "address": "0x801BCC88",
+      "name": "func_801BCC88",
       "size": 336
     },
     {
-      "address": "0x801BD0FC",
-      "name": "func_801BD0FC",
+      "address": "0x801BCDD8",
+      "name": "func_801BCDD8",
       "size": 24
     },
     {
-      "address": "0x801BD114",
+      "address": "0x801BCDF0",
       "name": "MemCardInitAndFormat",
       "size": 180
     },
     {
-      "address": "0x801BD1C8",
+      "address": "0x801BCEA4",
       "name": "SEL_Init",
       "size": 196
     },
     {
-      "address": "0x801BD28C",
+      "address": "0x801BCF68",
       "name": "HandleTitleScreen",
-      "size": 2596
+      "size": 6624
     },
     {
-      "address": "0x801BDCB0",
+      "address": "0x801BD98C",
       "name": "DestroyEntity",
       "size": 108
     },
     {
-      "address": "0x801BDD1C",
+      "address": "0x801BD9F8",
       "name": "SetStep",
       "size": 20
     },
     {
-      "address": "0x801BDD30",
+      "address": "0x801BDA0C",
       "name": "AnimateEntity",
       "size": 184
     },
     {
-      "address": "0x801BDDE8",
-      "name": "func_801BDDE8",
+      "address": "0x801BDAC4",
+      "name": "func_801BDAC4",
       "size": 272
     },
     {
-      "address": "0x801BDEF8",
-      "name": "func_801BDEF8",
+      "address": "0x801BDBD4",
+      "name": "func_801BDBD4",
       "size": 104
     },
     {
-      "address": "0x801BDF60",
-      "name": "func_801BDF60",
+      "address": "0x801BDC3C",
+      "name": "func_801BDC3C",
       "size": 540
     },
     {
-      "address": "0x801BE17C",
-      "name": "func_801BE17C",
+      "address": "0x801BDE58",
+      "name": "func_801BDE58",
       "size": 416
     },
     {
-      "address": "0x801BE31C",
-      "name": "func_801BE31C",
+      "address": "0x801BDFF8",
+      "name": "func_801BDFF8",
       "size": 436
     },
     {
-      "address": "0x801BE4D0",
-      "name": "func_801BE4D0",
+      "address": "0x801BE1AC",
+      "name": "func_801BE1AC",
       "size": 376
     },
     {
-      "address": "0x801BE648",
-      "name": "func_801BE648",
+      "address": "0x801BE324",
+      "name": "func_801BE324",
       "size": 128
     },
     {
-      "address": "0x801BE6C8",
-      "name": "func_801BE6C8",
+      "address": "0x801BE3A4",
+      "name": "func_801BE3A4",
       "size": 240
     },
     {
-      "address": "0x801BE7B8",
-      "name": "func_801BE7B8",
-      "size": 660
+      "address": "0x801BE494",
+      "name": "func_801BE494",
+      "size": 1204
     },
     {
-      "address": "0x801BEA4C",
-      "name": "func_801BEA4C",
+      "address": "0x801BE728",
+      "name": "func_801BE728",
       "size": 544
     },
     {
-      "address": "0x801BEC6C",
-      "name": "func_801BEC6C",
-      "size": 1624
+      "address": "0x801BE948",
+      "name": "func_801BE948",
+      "size": 2832
     },
     {
-      "address": "0x801BF2C4",
-      "name": "func_801BF2C4",
-      "size": 936
+      "address": "0x801BEFA0",
+      "name": "func_801BEFA0",
+      "size": 1208
     },
     {
-      "address": "0x801BF66C",
-      "name": "func_801BF66C",
+      "address": "0x801BF458",
+      "name": "func_801BF458",
       "size": 176
     },
     {
-      "address": "0x801BF71C",
+      "address": "0x801BF508",
       "name": "CutsceneUnk1",
       "size": 84
     },
     {
-      "address": "0x801BF770",
+      "address": "0x801BF55C",
       "name": "SetCutsceneScript",
       "size": 472
     },
     {
-      "address": "0x801BF948",
+      "address": "0x801BF734",
       "name": "CutsceneUnk3",
       "size": 92
     },
     {
-      "address": "0x801BF9A4",
+      "address": "0x801BF790",
       "name": "CutsceneUnk4",
       "size": 184
     },
     {
-      "address": "0x801BFA5C",
+      "address": "0x801BF848",
       "name": "DrawCutsceneActorName",
       "size": 388
     },
     {
-      "address": "0x801BFBE0",
+      "address": "0x801BF9CC",
       "name": "SetCutsceneEnd",
       "size": 44
     },
     {
-      "address": "0x801BFC0C",
+      "address": "0x801BF9F8",
       "name": "ScaleCutsceneAvatar",
       "size": 236
     },
     {
-      "address": "0x801BFCF8",
+      "address": "0x801BFAE4",
       "name": "SEL_EntityCutscene",
       "size": 3320
     },
     {
-      "address": "0x801C09F0",
-      "name": "func_801C09F0",
+      "address": "0x801C07DC",
+      "name": "func_801C07DC",
       "size": 380
     },
     {
-      "address": "0x801C0B6C",
-      "name": "func_801C0B6C",
+      "address": "0x801C0958",
+      "name": "func_801C0958",
       "size": 80
     },
     {
-      "address": "0x801C0BBC",
-      "name": "func_801C0BBC",
+      "address": "0x801C09A8",
+      "name": "func_801C09A8",
       "size": 280
     },
     {
-      "address": "0x801C0CD4",
-      "name": "func_801C0CD4",
-      "size": 1820
+      "address": "0x801C0AC0",
+      "name": "func_801C0AC0",
+      "size": 1896
     },
     {
-      "address": "0x801C13F0",
+      "address": "0x801C1228",
       "name": "SetupEvents",
       "size": 424
     },
     {
-      "address": "0x801C1598",
+      "address": "0x801C13D0",
       "name": "_peek_event_with_retry",
       "size": 160
     },
     {
-      "address": "0x801C1638",
+      "address": "0x801C1470",
       "name": "_peek_event",
       "size": 132
     },
     {
-      "address": "0x801C16BC",
-      "name": "_clear_event",
-      "size": 88
-    },
-    {
-      "address": "0x801C1714",
-      "name": "_card_event_x",
-      "size": 132
-    },
-    {
-      "address": "0x801C1798",
+      "address": "0x801C14F4",
       "name": "_clear_event_x",
       "size": 88
     },
     {
-      "address": "0x801C17F0",
+      "address": "0x801C154C",
+      "name": "_card_event_x",
+      "size": 132
+    },
+    {
+      "address": "0x801C15D0",
+      "name": "_clear_event",
+      "size": 88
+    },
+    {
+      "address": "0x801C1628",
       "name": "MemcardInit",
       "size": 16
     },
     {
-      "address": "0x801C1800",
+      "address": "0x801C1638",
       "name": "MemcardInfoInit",
       "size": 24
     },
     {
-      "address": "0x801C1818",
+      "address": "0x801C1650",
       "name": "MemcardParse",
       "size": 508
     },
     {
-      "address": "0x801C1A14",
+      "address": "0x801C184C",
       "name": "GetMemcardFreeBlockCount",
       "size": 40
     },
     {
-      "address": "0x801C1A3C",
+      "address": "0x801C1874",
       "name": "MemcardDetectSave",
       "size": 224
     },
     {
-      "address": "0x801C1B1C",
+      "address": "0x801C1954",
       "name": "IsMemcardBlockUsed",
       "size": 48
     },
     {
-      "address": "0x801C1B4C",
+      "address": "0x801C1984",
       "name": "MemcardReadFile",
       "size": 168
     },
     {
-      "address": "0x801C1BF4",
+      "address": "0x801C1A2C",
       "name": "MemcardWriteFile",
       "size": 212
     },
     {
-      "address": "0x801C1CC8",
+      "address": "0x801C1B00",
       "name": "MemcardEraseFile",
       "size": 72
     },
     {
-      "address": "0x801C1D10",
+      "address": "0x801C1B48",
       "name": "MemcardClose",
       "size": 124
     },
     {
-      "address": "0x801C1D8C",
-      "name": "func_801C1D8C",
+      "address": "0x801C1BC4",
+      "name": "func_801C1BC4",
       "size": 664
     },
     {
-      "address": "0x801C2024",
+      "address": "0x801C1E5C",
       "name": "MemcardFormat",
       "size": 140
     },
     {
-      "address": "0x801C20B0",
+      "address": "0x801C1EE8",
       "name": "GetSavePalette",
       "size": 56
     },
     {
-      "address": "0x801C20E8",
+      "address": "0x801C1F20",
       "name": "GetSaveIcon",
       "size": 56
     },
     {
-      "address": "0x801C2120",
-      "name": "func_801C2120",
+      "address": "0x801C1F58",
+      "name": "func_801C1F58",
       "size": 36
     },
     {
-      "address": "0x801C2144",
-      "name": "func_801C2144",
+      "address": "0x801C1F7C",
+      "name": "func_801C1F7C",
       "size": 224
     },
     {
-      "address": "0x801C2224",
-      "name": "func_801C2224",
+      "address": "0x801C205C",
+      "name": "func_801C205C",
       "size": 80
     },
     {
-      "address": "0x801C2274",
-      "name": "func_801C2274",
+      "address": "0x801C20AC",
+      "name": "func_801C20AC",
       "size": 272
     },
     {
-      "address": "0x801C2384",
-      "name": "func_801C2384",
+      "address": "0x801C21BC",
+      "name": "func_801C21BC",
       "size": 208
     },
     {
-      "address": "0x801C2454",
-      "name": "func_801C2454",
+      "address": "0x801C228C",
+      "name": "func_801C228C",
       "size": 100
     },
     {
-      "address": "0x801C24B8",
-      "name": "func_801C24B8",
+      "address": "0x801C22F0",
+      "name": "func_801C22F0",
       "size": 40
     },
     {
-      "address": "0x801C24E0",
-      "name": "func_801C24E0",
+      "address": "0x801C2318",
+      "name": "func_801C2318",
       "size": 124
     },
     {
-      "address": "0x801C255C",
-      "name": "func_801C255C",
+      "address": "0x801C2394",
+      "name": "func_801C2394",
       "size": 160
     },
     {
-      "address": "0x801C25FC",
-      "name": "func_801C25FC",
-      "size": 1304
+      "address": "0x801C2434",
+      "name": "func_801C2434",
+      "size": 152
     },
     {
-      "address": "0x801C2B14",
+      "address": "0x801C24CC",
+      "name": "func_801C24CC",
+      "size": 1312
+    },
+    {
+      "address": "0x801C29EC",
       "name": "MakeMemcardPath",
       "size": 172
     },
     {
-      "address": "0x801C2BC0",
+      "address": "0x801C2A98",
       "name": "StreamDiskIsReady",
       "size": 120
     },
     {
-      "address": "0x801C2C38",
+      "address": "0x801C2B10",
       "name": "StreamNext",
       "size": 208
     },
     {
-      "address": "0x801C2D08",
+      "address": "0x801C2BE0",
       "name": "StreamNextVlc",
       "size": 152
     },
     {
-      "address": "0x801C2DA0",
-      "name": "func_801C2DA0",
+      "address": "0x801C2C78",
+      "name": "func_801C2C78",
       "size": 40
     },
     {
-      "address": "0x801C2DC8",
-      "name": "func_801C2DC8",
+      "address": "0x801C2CA0",
+      "name": "func_801C2CA0",
       "size": 152
     },
     {
-      "address": "0x801C2E60",
-      "name": "func_801C2E60",
+      "address": "0x801C2D38",
+      "name": "func_801C2D38",
       "size": 408
     },
     {
-      "address": "0x801C2FF8",
-      "name": "func_801C2FF8",
+      "address": "0x801C2ED0",
+      "name": "func_801C2ED0",
       "size": 156
     },
     {
-      "address": "0x801C3094",
-      "name": "func_801C3094",
+      "address": "0x801C2F6C",
+      "name": "func_801C2F6C",
       "size": 104
     },
     {
-      "address": "0x801C30FC",
-      "name": "func_801C30FC",
+      "address": "0x801C2FD4",
+      "name": "func_801C2FD4",
       "size": 2016
     },
     {
-      "address": "0x801C38DC",
+      "address": "0x801C37B4",
       "name": "DecDCTReset",
       "size": 56
     },
     {
-      "address": "0x801C3914",
+      "address": "0x801C37EC",
       "name": "DecDCTGetEnv",
       "size": 140
     },
     {
-      "address": "0x801C39A0",
+      "address": "0x801C3878",
       "name": "DecDCTPutEnv",
       "size": 156
     },
     {
-      "address": "0x801C3A3C",
+      "address": "0x801C3914",
       "name": "DecDCTBufSize",
       "size": 12
     },
     {
-      "address": "0x801C3A48",
+      "address": "0x801C3920",
       "name": "DecDCTin",
       "size": 124
     },
     {
-      "address": "0x801C3AC4",
-      "name": "DecDCTout",
-      "size": 32
-    },
-    {
-      "address": "0x801C3AE4",
-      "name": "DecDCTinSync",
-      "size": 32
-    },
-    {
-      "address": "0x801C3B04",
+      "address": "0x801C399C",
       "name": "DecDCToutSync",
       "size": 32
     },
     {
-      "address": "0x801C3B24",
+      "address": "0x801C39BC",
+      "name": "DecDCTinSync",
+      "size": 32
+    },
+    {
+      "address": "0x801C39DC",
+      "name": "DecDCTout",
+      "size": 32
+    },
+    {
+      "address": "0x801C39FC",
       "name": "DecDCTinCallback",
       "size": 36
     },
     {
-      "address": "0x801C3B48",
+      "address": "0x801C3A20",
       "name": "DecDCToutCallback",
       "size": 36
     },
     {
-      "address": "0x801C3B6C",
+      "address": "0x801C3A44",
       "name": "MDEC_reset",
       "size": 252
     },
     {
-      "address": "0x801C3C68",
+      "address": "0x801C3B40",
       "name": "MDEC_in",
       "size": 148
     },
     {
-      "address": "0x801C3CFC",
+      "address": "0x801C3BD4",
       "name": "MDEC_out",
       "size": 144
     },
     {
-      "address": "0x801C3D8C",
+      "address": "0x801C3C64",
       "name": "MDEC_in_sync",
       "size": 152
     },
     {
-      "address": "0x801C3E24",
+      "address": "0x801C3CFC",
       "name": "MDEC_out_sync",
       "size": 152
     },
     {
-      "address": "0x801C3EBC",
+      "address": "0x801C3D94",
       "name": "timeout",
       "size": 304
     },
     {
-      "address": "0x801C3FF0",
-      "name": "func_801C3FF0",
+      "address": "0x801C3EC8",
+      "name": "func_801C3EC8",
       "size": 48
     },
     {
-      "address": "0x801C4020",
+      "address": "0x801C3EF8",
       "name": "DecDCTvlc",
       "size": 832
     }
-  ]
+  ],
+  "labels": []
 }

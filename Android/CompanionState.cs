@@ -180,7 +180,7 @@ internal static class CompanionState
             var relics = new List<CompanionRelic>();
             if (alucard)
             {
-                // SOTN Ultimate v1.5 exposes all 31 relics (0..30), including JP familiars and God Speed Shoes.
+                // SOTN Ultimate v1.6 exposes all 31 relics (0..30), including JP familiars and God Speed Shoes.
                 for (int id = 0; id < Inventory.RelicCount; id++)
                 {
                     if ((Inventory.GetRelic(id) & 1) != 0)

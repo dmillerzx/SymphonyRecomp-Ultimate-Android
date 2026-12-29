@@ -35,7 +35,7 @@ internal static class CompanionEquipment
     public const uint MenuStepAddress = 0x800978F8;
     private const uint MappingAddress = 0x801375D8;
     private const uint ScrollAddress = 0x8003C9C8;
-    private const uint EquipListCountAddr = 0x800FC2B8u; // SOTN Ultimate func_800FC2B8
+    private const uint EquipListCountAddr = 0x800FC2ACu; // SOTN Ultimate v1.6 func_800FC2AC
     private const int MaxHandListCount = 176;            // SOTN Ultimate returns 0xB0 (176) for EquipKind.Hand
     private const int Root = 0x10, Equip = 0x40, Hand = 0x51, Body = 0x61;
 
@@ -348,7 +348,7 @@ internal static class CompanionEquipment
         {
             if (!RelicAvailable(r.Id)) { Finish("This relic is not available in this save."); return; }
             if (step != 0x22) { NavigateToOverview(step, true); return; }
-            // SOTN Ultimate v1.5 shows all 31 relics (0..30) in two columns without skipping JP slots.
+            // SOTN Ultimate v1.6 shows all 31 relics (0..30) in two columns without skipping JP slots.
             int cursor = Inventory.RelicCursor, wanted = r.Id;
             if (cursor == wanted)
             {

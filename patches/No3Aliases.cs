@@ -113,10 +113,10 @@ public static partial class SoTN_no3
     public static void func_801A75D0(CpuContext c, IMemory m) => Dispatcher.Call(c, m, 0x801A75D0u);
     public static void func_801A7620(CpuContext c, IMemory m) => Dispatcher.Call(c, m, 0x801A7620u);
     public static void func_801AA384(CpuContext c, IMemory m) => Dispatcher.Call(c, m, 0x801AA384u);
-    public static void func_801BC840(CpuContext c, IMemory m) => Dispatcher.Call(c, m, 0x801C3CFCu);
-    public static void func_801BD5A0(CpuContext c, IMemory m) => Dispatcher.Call(c, m, 0x801C4AE0u);
+    public static void func_801BC840(CpuContext c, IMemory m) => Dispatcher.Call(c, m, 0x801C3D18u);
+    public static void func_801BD5A0(CpuContext c, IMemory m) => Dispatcher.Call(c, m, 0x801C4AFCu);
     public static void func_801BEE64(CpuContext c, IMemory m) => Dispatcher.Call(c, m, 0x801BEE64u);
-    public static void func_801C38FC(CpuContext c, IMemory m) => Dispatcher.Call(c, m, 0x801CAFD8u);
-    public static void func_801C586C(CpuContext c, IMemory m) => Dispatcher.Call(c, m, 0x801CD074u);
+    public static void func_801C38FC(CpuContext c, IMemory m) => Dispatcher.Call(c, m, 0x801CB0B8u);
+    public static void func_801C586C(CpuContext c, IMemory m) => Dispatcher.Call(c, m, 0x801CD154u);
     public static void func_801D410C(CpuContext c, IMemory m) => Dispatcher.Call(c, m, 0x801D410Cu);
 }

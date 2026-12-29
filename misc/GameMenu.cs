@@ -6,11 +6,11 @@ namespace Recompiled;
 
 public static class GameMenu
 {
-    const uint ClearBackbufferAddr = 0x800E44EC;
-    const uint Func801073C0Addr = 0x801073C0;
+    const uint ClearBackbufferAddr = 0x800E3824;
+    const uint Func801073C0Addr = 0x801067AC;
     const uint Func801361F8Addr = 0x801361F8;
-    const uint MuteSoundAddr = 0x80132760;
-    const uint SetGameStateAddr = 0x800E4124;
+    const uint MuteSoundAddr = 0x801326E4;
+    const uint SetGameStateAddr = 0x800E3498;
 
     const uint GameStateAddr = 0x8003C734;
     const uint GamePlay = 2;

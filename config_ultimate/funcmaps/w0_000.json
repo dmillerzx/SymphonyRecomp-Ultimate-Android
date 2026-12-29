@@ -1,136 +1,215 @@
 {
   "functions": [
     {
-      "address": "0x8017B0F4",
-      "name": "DestroyEntity",
-      "size": 108
-    },
-    {
-      "address": "0x8017B160",
-      "name": "LoadWeaponPalette",
-      "size": 152
-    },
-    {
-      "address": "0x8017B1F8",
-      "name": "SetSpriteBank1",
-      "size": 40
-    },
-    {
-      "address": "0x8017B220",
       "name": "SetSpriteBank2",
+      "address": "0x8017B218",
       "size": 40
     },
     {
-      "address": "0x8017B248",
-      "name": "SetWeaponAnimation",
-      "size": 40
-    },
-    {
-      "address": "0x8017B270",
-      "name": "DecelerateX",
-      "size": 72
-    },
-    {
-      "address": "0x8017B2B8",
-      "name": "DecelerateY",
-      "size": 72
-    },
-    {
-      "address": "0x8017B300",
       "name": "SetSpeedX",
+      "address": "0x8017B300",
       "size": 40
     },
     {
-      "address": "0x8017B328",
-      "name": "DestroyEntityWeapon",
-      "size": 112
+      "name": "DecelerateX",
+      "address": "0x8017B37C",
+      "size": 72
     },
     {
-      "address": "0x8017B398",
       "name": "SetWeaponProperties",
+      "address": "0x8017B394",
       "size": 252
     },
     {
-      "address": "0x8017B494",
       "name": "EntityWeaponAttack",
+      "address": "0x8017B490",
       "size": 540
     },
     {
+      "name": "func_8017B6AC",
+      "address": "0x8017B6AC",
+      "size": 8
+    },
+    {
+      "name": "func_8017B6B0",
       "address": "0x8017B6B0",
-      "name": "func_ptr_80170004",
       "size": 8
     },
     {
+      "name": "func_8017B6B4",
+      "address": "0x8017B6B4",
+      "size": 8
+    },
+    {
+      "name": "func_8017B6B8",
       "address": "0x8017B6B8",
-      "name": "func_ptr_80170008",
       "size": 8
     },
     {
-      "address": "0x8017B6C0",
-      "name": "func_ptr_8017000C",
-      "size": 8
-    },
-    {
-      "address": "0x8017B6C8",
-      "name": "func_ptr_80170010",
-      "size": 8
-    },
-    {
-      "address": "0x8017B6D0",
-      "name": "func_ptr_80170014",
-      "size": 8
-    },
-    {
-      "address": "0x8017B6D8",
-      "name": "GetWeaponId",
-      "size": 8
-    },
-    {
-      "address": "0x8017B6E0",
       "name": "EntityWeaponShieldSpell",
+      "address": "0x8017B6FC",
       "size": 8
     },
     {
-      "address": "0x8017B6E8",
-      "name": "func_ptr_80170024",
-      "size": 8
-    },
-    {
-      "address": "0x8017B6F0",
-      "name": "func_ptr_80170028",
-      "size": 8
-    },
-    {
-      "address": "0x8017B6F8",
-      "name": "WeaponUnused2C",
-      "size": 8
-    },
-    {
+      "name": "func_8017B700",
       "address": "0x8017B700",
-      "name": "WeaponUnused30",
       "size": 8
     },
     {
-      "address": "0x8017B708",
       "name": "WeaponUnused34",
+      "address": "0x8017B708",
       "size": 8
     },
     {
+      "name": "func_8017B70C",
+      "address": "0x8017B70C",
+      "size": 8
+    },
+    {
+      "name": "WeaponUnused2C",
       "address": "0x8017B710",
-      "name": "WeaponUnused38",
       "size": 8
     },
     {
+      "name": "WeaponUnused30",
+      "address": "0x8017B714",
+      "size": 8
+    },
+    {
+      "name": "WeaponUnused38",
       "address": "0x8017B718",
+      "size": 8
+    },
+    {
       "name": "WeaponUnused3C",
+      "address": "0x8017B71C",
+      "size": 8
+    },
+    {
+      "address": "0x8017E0F4",
+      "name": "func_8017E0F4",
+      "size": 108
+    },
+    {
+      "address": "0x8017E160",
+      "name": "func_8017E160",
+      "size": 152
+    },
+    {
+      "address": "0x8017E1F8",
+      "name": "func_8017E1F8",
+      "size": 40
+    },
+    {
+      "address": "0x8017E220",
+      "name": "func_8017E220",
+      "size": 40
+    },
+    {
+      "address": "0x8017E248",
+      "name": "func_8017E248",
+      "size": 40
+    },
+    {
+      "address": "0x8017E270",
+      "name": "func_8017E270",
+      "size": 72
+    },
+    {
+      "address": "0x8017E2B8",
+      "name": "func_8017E2B8",
+      "size": 72
+    },
+    {
+      "address": "0x8017E300",
+      "name": "func_8017E300",
+      "size": 40
+    },
+    {
+      "address": "0x8017E328",
+      "name": "func_8017E328",
+      "size": 112
+    },
+    {
+      "address": "0x8017E398",
+      "name": "func_8017E398",
+      "size": 252
+    },
+    {
+      "address": "0x8017E494",
+      "name": "func_8017E494",
+      "size": 540
+    },
+    {
+      "address": "0x8017E6B0",
+      "name": "func_8017E6B0",
+      "size": 8
+    },
+    {
+      "address": "0x8017E6B8",
+      "name": "func_8017E6B8",
+      "size": 8
+    },
+    {
+      "address": "0x8017E6C0",
+      "name": "func_8017E6C0",
+      "size": 8
+    },
+    {
+      "address": "0x8017E6C8",
+      "name": "func_8017E6C8",
+      "size": 8
+    },
+    {
+      "address": "0x8017E6D0",
+      "name": "func_8017E6D0",
+      "size": 8
+    },
+    {
+      "address": "0x8017E6D8",
+      "name": "func_8017E6D8",
+      "size": 8
+    },
+    {
+      "address": "0x8017E6E0",
+      "name": "func_8017E6E0",
+      "size": 8
+    },
+    {
+      "address": "0x8017E6E8",
+      "name": "func_8017E6E8",
+      "size": 8
+    },
+    {
+      "address": "0x8017E6F0",
+      "name": "func_8017E6F0",
+      "size": 8
+    },
+    {
+      "address": "0x8017E6F8",
+      "name": "func_8017E6F8",
+      "size": 8
+    },
+    {
+      "address": "0x8017E700",
+      "name": "func_8017E700",
+      "size": 8
+    },
+    {
+      "address": "0x8017E708",
+      "name": "func_8017E708",
+      "size": 8
+    },
+    {
+      "address": "0x8017E710",
+      "name": "func_8017E710",
+      "size": 8
+    },
+    {
+      "address": "0x8017E718",
+      "name": "func_8017E718",
       "size": 8
     }
   ],
-  "labels": [
-    {
-      "address": "0x8017B720",
-      "name": "D_4000_8017B700",
-      "size": 6400
-    }
-  ]
+  "labels": []
 }

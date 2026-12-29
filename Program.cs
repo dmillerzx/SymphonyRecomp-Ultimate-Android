@@ -15,6 +15,7 @@ RecompOne.Runtime.Features.FrameInterpolation = false;
 Directory.CreateDirectory("translations");
 
 DiscCheck.Register();
+UltimateV16Aliases.Register();
 Recompiled.Translation.GameLanguage.Register();
 WidescreenPatch.Register();
 TextureSourcesPatch.Register();

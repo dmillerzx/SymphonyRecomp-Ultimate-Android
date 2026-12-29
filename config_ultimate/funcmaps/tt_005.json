@@ -73,7 +73,7 @@
     {
       "address": "0x80176510",
       "name": "TT_005_UpdateServantAdditionalInit_tt_002",
-      "size": 3708
+      "size": 3780
     },
     {
       "address": "0x80176B78",
@@ -83,96 +83,96 @@
     {
       "address": "0x80176CA4",
       "name": "TT_005_UpdateServantSitOnShoulder",
-      "size": 1768
+      "size": 1840
     },
     {
-      "address": "0x8017738C",
+      "address": "0x801773D4",
       "name": "TT_005_UpdateServantOfferHint",
       "size": 1496
     },
     {
-      "address": "0x80177964",
+      "address": "0x801779AC",
       "name": "TT_005_UpdateEntitySetRoomSpecialState",
       "size": 4460
     },
     {
-      "address": "0x80177AD0",
-      "name": "func_80177AD0",
+      "address": "0x80177B18",
+      "name": "func_80177B18",
       "size": 4420
     },
     {
-      "address": "0x80177F70",
-      "name": "func_80177F70",
+      "address": "0x80177FB8",
+      "name": "func_80177FB8",
       "size": 32
     },
     {
-      "address": "0x80177F90",
+      "address": "0x80177FD8",
       "name": "TT_005_UpdateSubEntityUseItem",
       "size": 1752
     },
     {
-      "address": "0x80178668",
-      "name": "func_80178668",
+      "address": "0x801786B0",
+      "name": "func_801786B0",
       "size": 424
     },
     {
-      "address": "0x80178810",
+      "address": "0x80178858",
       "name": "DestroyEntity",
       "size": 108
     },
     {
-      "address": "0x8017887C",
-      "name": "func_8017887C",
+      "address": "0x801788C4",
+      "name": "func_801788C4",
       "size": 56
     },
     {
-      "address": "0x801788B4",
-      "name": "func_801788B4",
+      "address": "0x801788FC",
+      "name": "func_801788FC",
       "size": 128
     },
     {
-      "address": "0x80178934",
-      "name": "func_80178934",
+      "address": "0x8017897C",
+      "name": "func_8017897C",
       "size": 68
     },
     {
-      "address": "0x80178978",
-      "name": "func_80178978",
+      "address": "0x801789C0",
+      "name": "func_801789C0",
       "size": 116
     },
     {
-      "address": "0x801789EC",
-      "name": "func_801789EC",
+      "address": "0x80178A34",
+      "name": "func_80178A34",
       "size": 80
     },
     {
-      "address": "0x80178A3C",
-      "name": "func_80178A3C",
+      "address": "0x80178A84",
+      "name": "func_80178A84",
       "size": 472
     },
     {
-      "address": "0x80178C14",
-      "name": "func_80178C14",
+      "address": "0x80178C5C",
+      "name": "func_80178C5C",
       "size": 980
     },
     {
-      "address": "0x80178FE8",
-      "name": "func_80178FE8",
+      "address": "0x80179030",
+      "name": "func_80179030",
       "size": 188
     },
     {
-      "address": "0x801790A4",
-      "name": "func_801790A4",
+      "address": "0x801790EC",
+      "name": "func_801790EC",
       "size": 280
     },
     {
-      "address": "0x801791BC",
-      "name": "func_801791BC",
+      "address": "0x80179204",
+      "name": "func_80179204",
       "size": 172
     },
     {
-      "address": "0x80179268",
-      "name": "func_80179268",
+      "address": "0x801792B0",
+      "name": "func_801792B0",
       "size": 116
     }
   ],

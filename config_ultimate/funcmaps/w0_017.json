@@ -1,146 +1,185 @@
 {
   "functions": [
     {
-      "address": "0x8017A3AC",
-      "name": "DestroyEntity",
-      "size": 108
-    },
-    {
-      "address": "0x8017A418",
       "name": "LoadWeaponPalette",
+      "address": "0x8017A418",
       "size": 152
     },
     {
-      "address": "0x8017A4B0",
-      "name": "SetSpriteBank1",
-      "size": 40
-    },
-    {
-      "address": "0x8017A4D8",
-      "name": "SetSpriteBank2",
-      "size": 40
-    },
-    {
-      "address": "0x8017A500",
       "name": "SetWeaponAnimation",
+      "address": "0x8017A500",
       "size": 40
     },
     {
-      "address": "0x8017A528",
-      "name": "DecelerateX",
-      "size": 72
-    },
-    {
-      "address": "0x8017A570",
       "name": "DecelerateY",
+      "address": "0x8017A570",
       "size": 72
     },
     {
-      "address": "0x8017A5B8",
-      "name": "SetSpeedX",
+      "name": "func_8017B084",
+      "address": "0x8017B084",
+      "size": 8
+    },
+    {
+      "name": "func_8017B08C",
+      "address": "0x8017B08C",
+      "size": 8
+    },
+    {
+      "name": "func_8017B094",
+      "address": "0x8017B094",
+      "size": 8
+    },
+    {
+      "name": "func_8017B09C",
+      "address": "0x8017B09C",
+      "size": 8
+    },
+    {
+      "name": "func_8017B0A4",
+      "address": "0x8017B0A4",
+      "size": 8
+    },
+    {
+      "name": "GetWeaponId",
+      "address": "0x8017B0AC",
+      "size": 8
+    },
+    {
+      "name": "EntityWeaponShieldSpell",
+      "address": "0x8017B0B4",
+      "size": 8
+    },
+    {
+      "name": "func_8017B0BC",
+      "address": "0x8017B0BC",
+      "size": 8
+    },
+    {
+      "address": "0x8017D3AC",
+      "name": "func_8017D3AC",
+      "size": 108
+    },
+    {
+      "address": "0x8017D418",
+      "name": "func_8017D418",
+      "size": 152
+    },
+    {
+      "address": "0x8017D4B0",
+      "name": "func_8017D4B0",
       "size": 40
     },
     {
-      "address": "0x8017A5E0",
-      "name": "DestroyEntityWeapon",
+      "address": "0x8017D4D8",
+      "name": "func_8017D4D8",
+      "size": 40
+    },
+    {
+      "address": "0x8017D500",
+      "name": "func_8017D500",
+      "size": 40
+    },
+    {
+      "address": "0x8017D528",
+      "name": "func_8017D528",
+      "size": 72
+    },
+    {
+      "address": "0x8017D570",
+      "name": "func_8017D570",
+      "size": 72
+    },
+    {
+      "address": "0x8017D5B8",
+      "name": "func_8017D5B8",
+      "size": 40
+    },
+    {
+      "address": "0x8017D5E0",
+      "name": "func_8017D5E0",
       "size": 112
     },
     {
-      "address": "0x8017A650",
-      "name": "SetWeaponProperties",
+      "address": "0x8017D650",
+      "name": "func_8017D650",
       "size": 252
     },
     {
-      "address": "0x8017A74C",
-      "name": "EntityWeaponAttack",
-      "size": 2360
+      "address": "0x8017D74C",
+      "name": "func_8017D74C",
+      "size": 2460
     },
     {
-      "address": "0x8017B084",
-      "name": "func_ptr_80170004",
+      "address": "0x8017E0E8",
+      "name": "func_8017E0E8",
       "size": 8
     },
     {
-      "address": "0x8017B08C",
-      "name": "func_ptr_80170008",
+      "address": "0x8017E0F0",
+      "name": "func_8017E0F0",
       "size": 8
     },
     {
-      "address": "0x8017B094",
-      "name": "func_ptr_8017000C",
+      "address": "0x8017E0F8",
+      "name": "func_8017E0F8",
       "size": 8
     },
     {
-      "address": "0x8017B09C",
-      "name": "func_ptr_80170010",
+      "address": "0x8017E100",
+      "name": "func_8017E100",
       "size": 8
     },
     {
-      "address": "0x8017B0A4",
-      "name": "func_ptr_80170014",
+      "address": "0x8017E108",
+      "name": "func_8017E108",
       "size": 8
     },
     {
-      "address": "0x8017B0AC",
-      "name": "GetWeaponId",
+      "address": "0x8017E110",
+      "name": "func_8017E110",
       "size": 8
     },
     {
-      "address": "0x8017B0B4",
-      "name": "EntityWeaponShieldSpell",
+      "address": "0x8017E118",
+      "name": "func_8017E118",
       "size": 8
     },
     {
-      "address": "0x8017B0BC",
-      "name": "func_ptr_80170024",
+      "address": "0x8017E120",
+      "name": "func_8017E120",
       "size": 8
     },
     {
-      "address": "0x8017B0C4",
-      "name": "func_ptr_80170028",
+      "address": "0x8017E128",
+      "name": "func_8017E128",
       "size": 8
     },
     {
-      "address": "0x8017B0CC",
-      "name": "WeaponUnused2C",
+      "address": "0x8017E130",
+      "name": "func_8017E130",
       "size": 8
     },
     {
-      "address": "0x8017B0D4",
-      "name": "WeaponUnused30",
+      "address": "0x8017E138",
+      "name": "func_8017E138",
       "size": 8
     },
     {
-      "address": "0x8017B0DC",
-      "name": "WeaponUnused34",
+      "address": "0x8017E140",
+      "name": "func_8017E140",
       "size": 8
     },
     {
-      "address": "0x8017B0E4",
-      "name": "WeaponUnused38",
+      "address": "0x8017E148",
+      "name": "func_8017E148",
       "size": 8
     },
     {
-      "address": "0x8017B0EC",
-      "name": "WeaponUnused3C",
+      "address": "0x8017E150",
+      "name": "func_8017E150",
       "size": 8
     }
   ],
-  "labels": [
-    {
-      "address": "0x8017B0F4",
-      "name": "D_7B000_8017B0F4",
-      "size": 24
-    },
-    {
-      "address": "0x8017B10C",
-      "name": "D_7B000_8017B10C",
-      "size": 744
-    },
-    {
-      "address": "0x8017B3F4",
-      "name": "D_7B000_8017B3F4",
-      "size": 7180
-    }
-  ]
+  "labels": []
 }

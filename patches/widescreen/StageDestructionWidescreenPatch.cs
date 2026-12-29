@@ -102,7 +102,8 @@ public static partial class WidescreenPatch
 
     static uint DestructionEntity(IMemory m)
     {
-        uint update = StageSym(m, "func_801BEA70").Addr;
+        uint update = StageSym(m, "func_801BEAB4").Addr;
+        if (update == 0) update = StageSym(m, "func_801BEA70").Addr;
         if (update == 0) update = StageSym(m, "func_801BD8F0").Addr;
         if (update == 0) return 0;
         for (int i = StageEntityStart; i < TotalEntityCount; i++)

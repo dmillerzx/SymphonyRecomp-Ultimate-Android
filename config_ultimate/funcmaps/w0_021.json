@@ -1,139 +1,285 @@
 {
   "functions": [
     {
-      "address": "0x8017A7F8",
       "name": "DestroyEntity",
+      "address": "0x8017A7F8",
       "size": 108
     },
     {
-      "address": "0x8017A864",
       "name": "LoadWeaponPalette",
+      "address": "0x8017A864",
       "size": 152
     },
     {
-      "address": "0x8017A8FC",
       "name": "SetSpriteBank1",
+      "address": "0x8017A8FC",
       "size": 40
     },
     {
-      "address": "0x8017A924",
       "name": "SetSpriteBank2",
+      "address": "0x8017A924",
       "size": 40
     },
     {
-      "address": "0x8017A94C",
       "name": "SetWeaponAnimation",
+      "address": "0x8017A94C",
       "size": 40
     },
     {
-      "address": "0x8017A974",
       "name": "DecelerateX",
+      "address": "0x8017A974",
       "size": 72
     },
     {
-      "address": "0x8017A9BC",
       "name": "DecelerateY",
+      "address": "0x8017A9BC",
       "size": 72
     },
     {
-      "address": "0x8017AA04",
       "name": "SetSpeedX",
+      "address": "0x8017AA04",
       "size": 40
     },
     {
-      "address": "0x8017AA2C",
       "name": "DestroyEntityWeapon",
+      "address": "0x8017AA2C",
       "size": 112
     },
     {
-      "address": "0x8017AA9C",
       "name": "SetWeaponProperties",
+      "address": "0x8017AA9C",
       "size": 252
     },
     {
+      "name": "func_8017AB98",
       "address": "0x8017AB98",
-      "name": "func_97000_8017AB54",
       "size": 984
     },
     {
+      "name": "func_8017AF70",
       "address": "0x8017AF70",
-      "name": "func_97000_8017AF2C",
       "size": 380
     },
     {
-      "address": "0x8017B0EC",
       "name": "EntityWeaponAttack",
+      "address": "0x8017B0EC",
       "size": 1728
     },
     {
+      "name": "func_8017B7AC",
       "address": "0x8017B7AC",
-      "name": "func_ptr_80170004",
       "size": 1000
     },
     {
+      "name": "func_8017BB94",
       "address": "0x8017BB94",
-      "name": "func_ptr_80170008",
       "size": 8
     },
     {
+      "name": "func_8017BB9C",
       "address": "0x8017BB9C",
-      "name": "func_ptr_8017000C",
       "size": 8
     },
     {
+      "name": "func_8017BBA4",
       "address": "0x8017BBA4",
-      "name": "func_ptr_80170010",
       "size": 8
     },
     {
+      "name": "func_8017BBAC",
       "address": "0x8017BBAC",
-      "name": "func_ptr_80170014",
       "size": 8
     },
     {
-      "address": "0x8017BBB4",
       "name": "GetWeaponId",
+      "address": "0x8017BBB4",
       "size": 8
     },
     {
-      "address": "0x8017BBBC",
       "name": "EntityWeaponShieldSpell",
+      "address": "0x8017BBBC",
       "size": 8
     },
     {
+      "name": "func_8017BBC4",
       "address": "0x8017BBC4",
-      "name": "func_ptr_80170024",
       "size": 8
     },
     {
+      "name": "func_8017BBCC",
       "address": "0x8017BBCC",
-      "name": "func_ptr_80170028",
       "size": 8
     },
     {
-      "address": "0x8017BBD4",
       "name": "WeaponUnused2C",
+      "address": "0x8017BBD4",
       "size": 8
     },
     {
-      "address": "0x8017BBDC",
       "name": "WeaponUnused30",
+      "address": "0x8017BBDC",
       "size": 8
     },
     {
-      "address": "0x8017BBE4",
       "name": "WeaponUnused34",
+      "address": "0x8017BBE4",
       "size": 8
     },
     {
-      "address": "0x8017BBEC",
       "name": "WeaponUnused38",
+      "address": "0x8017BBEC",
       "size": 8
     },
     {
-      "address": "0x8017BBF4",
       "name": "WeaponUnused3C",
+      "address": "0x8017BBF4",
+      "size": 8
+    },
+    {
+      "address": "0x8017D1FC",
+      "name": "func_8017D1FC",
+      "size": 8
+    },
+    {
+      "address": "0x8017D234",
+      "name": "func_8017D234",
+      "size": 8
+    },
+    {
+      "address": "0x8017D7F8",
+      "name": "func_8017D7F8",
+      "size": 108
+    },
+    {
+      "address": "0x8017D864",
+      "name": "func_8017D864",
+      "size": 152
+    },
+    {
+      "address": "0x8017D8FC",
+      "name": "func_8017D8FC",
+      "size": 40
+    },
+    {
+      "address": "0x8017D924",
+      "name": "func_8017D924",
+      "size": 40
+    },
+    {
+      "address": "0x8017D94C",
+      "name": "func_8017D94C",
+      "size": 40
+    },
+    {
+      "address": "0x8017D974",
+      "name": "func_8017D974",
+      "size": 72
+    },
+    {
+      "address": "0x8017D9BC",
+      "name": "func_8017D9BC",
+      "size": 72
+    },
+    {
+      "address": "0x8017DA04",
+      "name": "func_8017DA04",
+      "size": 40
+    },
+    {
+      "address": "0x8017DA2C",
+      "name": "func_8017DA2C",
+      "size": 112
+    },
+    {
+      "address": "0x8017DA9C",
+      "name": "func_8017DA9C",
+      "size": 252
+    },
+    {
+      "address": "0x8017DB98",
+      "name": "func_8017DB98",
+      "size": 984
+    },
+    {
+      "address": "0x8017DF70",
+      "name": "func_8017DF70",
+      "size": 380
+    },
+    {
+      "address": "0x8017E0EC",
+      "name": "func_8017E0EC",
+      "size": 1756
+    },
+    {
+      "address": "0x8017E7C8",
+      "name": "func_8017E7C8",
+      "size": 1000
+    },
+    {
+      "address": "0x8017EBB0",
+      "name": "func_8017EBB0",
+      "size": 8
+    },
+    {
+      "address": "0x8017EBB8",
+      "name": "func_8017EBB8",
+      "size": 8
+    },
+    {
+      "address": "0x8017EBC0",
+      "name": "func_8017EBC0",
+      "size": 8
+    },
+    {
+      "address": "0x8017EBC8",
+      "name": "func_8017EBC8",
+      "size": 8
+    },
+    {
+      "address": "0x8017EBD0",
+      "name": "func_8017EBD0",
+      "size": 8
+    },
+    {
+      "address": "0x8017EBD8",
+      "name": "func_8017EBD8",
+      "size": 8
+    },
+    {
+      "address": "0x8017EBE0",
+      "name": "func_8017EBE0",
+      "size": 8
+    },
+    {
+      "address": "0x8017EBE8",
+      "name": "func_8017EBE8",
+      "size": 8
+    },
+    {
+      "address": "0x8017EBF0",
+      "name": "func_8017EBF0",
+      "size": 8
+    },
+    {
+      "address": "0x8017EBF8",
+      "name": "func_8017EBF8",
+      "size": 8
+    },
+    {
+      "address": "0x8017EC00",
+      "name": "func_8017EC00",
+      "size": 8
+    },
+    {
+      "address": "0x8017EC08",
+      "name": "func_8017EC08",
+      "size": 8
+    },
+    {
+      "address": "0x8017EC10",
+      "name": "func_8017EC10",
       "size": 8
     }
-  ]
+  ],
+  "labels": []
 }

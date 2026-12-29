@@ -58,7 +58,12 @@
     {
       "address": "0x8013D0AC",
       "name": "func_8013D0AC",
-      "size": 20
+      "size": 8
+    },
+    {
+      "address": "0x8013D0B4",
+      "name": "func_8013D0B4",
+      "size": 12
     },
     {
       "address": "0x8013D16C",
@@ -113,7 +118,12 @@
     {
       "address": "0x8013E548",
       "name": "func_8013E548",
-      "size": 24
+      "size": 12
+    },
+    {
+      "address": "0x8013E554",
+      "name": "func_8013E554",
+      "size": 12
     },
     {
       "address": "0x8013E660",
@@ -153,7 +163,12 @@
     {
       "address": "0x8013F2F4",
       "name": "func_8013F2F4",
-      "size": 28
+      "size": 8
+    },
+    {
+      "address": "0x8013F2FC",
+      "name": "func_8013F2FC",
+      "size": 20
     },
     {
       "address": "0x8013FCB4",
@@ -308,7 +323,12 @@
     {
       "address": "0x801454E0",
       "name": "func_801454E0",
-      "size": 48
+      "size": 28
+    },
+    {
+      "address": "0x801454FC",
+      "name": "func_801454FC",
+      "size": 20
     },
     {
       "address": "0x80145894",
@@ -343,7 +363,22 @@
     {
       "address": "0x80146DE4",
       "name": "func_80146DE4",
-      "size": 80
+      "size": 16
+    },
+    {
+      "address": "0x80146DF4",
+      "name": "func_80146DF4",
+      "size": 32
+    },
+    {
+      "address": "0x80146E14",
+      "name": "func_80146E14",
+      "size": 16
+    },
+    {
+      "address": "0x80146E24",
+      "name": "func_80146E24",
+      "size": 16
     },
     {
       "address": "0x80146E4C",
@@ -398,7 +433,12 @@
     {
       "address": "0x80147DC4",
       "name": "func_80147DC4",
-      "size": 64
+      "size": 48
+    },
+    {
+      "address": "0x80147DF4",
+      "name": "func_80147DF4",
+      "size": 16
     },
     {
       "address": "0x8014802C",
@@ -458,12 +498,22 @@
     {
       "address": "0x80149510",
       "name": "func_80149510",
-      "size": 16
+      "size": 8
+    },
+    {
+      "address": "0x80149518",
+      "name": "func_80149518",
+      "size": 8
     },
     {
       "address": "0x80149528",
       "name": "func_80149528",
-      "size": 32
+      "size": 16
+    },
+    {
+      "address": "0x80149538",
+      "name": "func_80149538",
+      "size": 16
     },
     {
       "address": "0x80149550",
@@ -698,7 +748,12 @@
     {
       "address": "0x8014FA6C",
       "name": "func_8014FA6C",
-      "size": 28
+      "size": 12
+    },
+    {
+      "address": "0x8014FA78",
+      "name": "func_8014FA78",
+      "size": 16
     },
     {
       "address": "0x8014FAA0",
@@ -723,7 +778,17 @@
     {
       "address": "0x8014FF68",
       "name": "func_8014FF68",
-      "size": 40
+      "size": 8
+    },
+    {
+      "address": "0x8014FF70",
+      "name": "func_8014FF70",
+      "size": 16
+    },
+    {
+      "address": "0x8014FF80",
+      "name": "func_8014FF80",
+      "size": 16
     },
     {
       "address": "0x8014FF94",
@@ -738,12 +803,22 @@
     {
       "address": "0x80150060",
       "name": "func_80150060",
-      "size": 32
+      "size": 16
+    },
+    {
+      "address": "0x80150070",
+      "name": "func_80150070",
+      "size": 16
     },
     {
       "address": "0x80150AA4",
       "name": "func_80150AA4",
-      "size": 28
+      "size": 12
+    },
+    {
+      "address": "0x80150AB0",
+      "name": "func_80150AB0",
+      "size": 16
     },
     {
       "address": "0x80150AD8",
@@ -758,12 +833,22 @@
     {
       "address": "0x80150FD8",
       "name": "func_80150FD8",
-      "size": 32
+      "size": 16
+    },
+    {
+      "address": "0x80150FE8",
+      "name": "func_80150FE8",
+      "size": 16
     },
     {
       "address": "0x80151A84",
       "name": "func_80151A84",
-      "size": 48
+      "size": 36
+    },
+    {
+      "address": "0x80151AA8",
+      "name": "func_80151AA8",
+      "size": 12
     },
     {
       "address": "0x80151AB8",
@@ -823,7 +908,17 @@
     {
       "address": "0x80152AA8",
       "name": "func_80152AA8",
-      "size": 40
+      "size": 16
+    },
+    {
+      "address": "0x80152AB8",
+      "name": "func_80152AB8",
+      "size": 12
+    },
+    {
+      "address": "0x80152AC4",
+      "name": "func_80152AC4",
+      "size": 12
     },
     {
       "address": "0x80152CE4",
@@ -838,7 +933,12 @@
     {
       "address": "0x80152D04",
       "name": "func_80152D04",
-      "size": 16
+      "size": 8
+    },
+    {
+      "address": "0x80152D0C",
+      "name": "func_80152D0C",
+      "size": 8
     },
     {
       "address": "0x80152EC8",
@@ -863,7 +963,12 @@
     {
       "address": "0x80155B68",
       "name": "func_80155B68",
-      "size": 84
+      "size": 52
+    },
+    {
+      "address": "0x80155B9C",
+      "name": "func_80155B9C",
+      "size": 32
     },
     {
       "address": "0x80155C30",
@@ -873,7 +978,12 @@
     {
       "address": "0x80155C44",
       "name": "func_80155C44",
-      "size": 28
+      "size": 8
+    },
+    {
+      "address": "0x80155C4C",
+      "name": "func_80155C4C",
+      "size": 20
     },
     {
       "address": "0x80156078",
@@ -901,814 +1011,975 @@
       "size": 8
     },
     {
-      "address": "0x80156E98",
+      "address": "0x8015673C",
+      "name": "func_8015673C",
+      "size": 12
+    },
+    {
+      "address": "0x8015676C",
+      "name": "func_8015676C",
+      "size": 12
+    },
+    {
+      "address": "0x80156A60",
+      "name": "func_80156A60",
+      "size": 16
+    },
+    {
+      "address": "0x80156B60",
+      "name": "func_80156B60",
+      "size": 12
+    },
+    {
+      "address": "0x80156B88",
+      "name": "func_80156B88",
+      "size": 20
+    },
+    {
+      "address": "0x80156C0C",
+      "name": "func_80156C0C",
+      "size": 8
+    },
+    {
+      "address": "0x80156E74",
+      "name": "func_80156E74",
+      "size": 8
+    },
+    {
+      "address": "0x80156E94",
+      "name": "func_80156E94",
+      "size": 12
+    },
+    {
+      "address": "0x80156EC4",
+      "name": "func_80156EC4",
+      "size": 24
+    },
+    {
+      "address": "0x80156FCC",
+      "name": "func_80156FCC",
+      "size": 8
+    },
+    {
+      "address": "0x801571D0",
+      "name": "func_801571D0",
+      "size": 8
+    },
+    {
+      "address": "0x801571DC",
+      "name": "func_801571DC",
+      "size": 24
+    },
+    {
+      "address": "0x80157360",
+      "name": "func_80157360",
+      "size": 12
+    },
+    {
+      "address": "0x801576C0",
+      "name": "func_801576C0",
+      "size": 8
+    },
+    {
+      "address": "0x801576D4",
+      "name": "func_801576D4",
+      "size": 8
+    },
+    {
+      "address": "0x801576F8",
+      "name": "func_801576F8",
+      "size": 12
+    },
+    {
+      "address": "0x80157844",
+      "name": "func_80157844",
+      "size": 8
+    },
+    {
+      "address": "0x80157E5C",
+      "name": "func_80157E5C",
+      "size": 8
+    },
+    {
+      "address": "0x80157FDC",
+      "name": "func_80157FDC",
+      "size": 8
+    },
+    {
+      "address": "0x80158018",
+      "name": "func_80158018",
+      "size": 8
+    },
+    {
+      "address": "0x801581D4",
+      "name": "func_801581D4",
+      "size": 8
+    },
+    {
+      "address": "0x80158390",
+      "name": "func_80158390",
+      "size": 8
+    },
+    {
+      "address": "0x8015854C",
+      "name": "func_8015854C",
+      "size": 8
+    },
+    {
+      "address": "0x80158708",
+      "name": "func_80158708",
+      "size": 8
+    },
+    {
+      "address": "0x80158F20",
       "name": "DestroyEntity",
       "size": 108
     },
     {
-      "address": "0x80156F04",
+      "address": "0x80158F8C",
       "name": "GetTeleportToOtherCastle",
       "size": 280
     },
     {
-      "address": "0x8015701C",
-      "name": "func_8015701C",
+      "address": "0x801590A4",
+      "name": "func_801590A4",
       "size": 348
     },
     {
-      "address": "0x80157178",
+      "address": "0x80159200",
       "name": "RicInit",
-      "size": 904
+      "size": 936
     },
     {
-      "address": "0x80157500",
+      "address": "0x801595A8",
       "name": "CheckStageCollision",
       "size": 1516
     },
     {
-      "address": "0x80157AEC",
+      "address": "0x80159B94",
       "name": "CheckBladeDashInput",
       "size": 444
     },
     {
-      "address": "0x80157CA8",
+      "address": "0x80159D50",
       "name": "CheckHighJumpInput",
       "size": 428
     },
     {
-      "address": "0x80157E54",
+      "address": "0x80159EFC",
       "name": "RicMain",
-      "size": 3016
+      "size": 3040
     },
     {
-      "address": "0x80158A1C",
+      "address": "0x8015AADC",
       "name": "RicDebugOff",
       "size": 16
     },
     {
-      "address": "0x80158A2C",
+      "address": "0x8015AAEC",
       "name": "RicDebugEnter",
       "size": 68
     },
     {
-      "address": "0x80158A70",
+      "address": "0x8015AB30",
       "name": "RicDebugExit",
       "size": 72
     },
     {
-      "address": "0x80158AB8",
+      "address": "0x8015AB78",
       "name": "RicDebug",
       "size": 680
     },
     {
-      "address": "0x80158D60",
-      "name": "func_80158D60",
+      "address": "0x8015AE20",
+      "name": "func_8015AE20",
       "size": 248
     },
     {
-      "address": "0x80158E58",
+      "address": "0x8015AF18",
       "name": "RicStepStand",
       "size": 1020
     },
     {
-      "address": "0x80159254",
+      "address": "0x8015B314",
       "name": "RicStepWalk",
       "size": 108
     },
     {
-      "address": "0x801592C0",
+      "address": "0x8015B380",
       "name": "RicStepRun",
       "size": 252
     },
     {
-      "address": "0x801593BC",
+      "address": "0x8015B47C",
       "name": "RicStepJump",
       "size": 1336
     },
     {
-      "address": "0x801598F4",
+      "address": "0x8015B9B4",
       "name": "RicStepFall",
-      "size": 152
+      "size": 272
     },
     {
-      "address": "0x8015998C",
-      "name": "func_8015998C",
-      "size": 1368
+      "address": "0x8015BAC4",
+      "name": "func_8015BAC4",
+      "size": 4728
     },
     {
-      "address": "0x80159EE4",
+      "address": "0x8015C01C",
       "name": "RicResetPose",
       "size": 60
     },
     {
-      "address": "0x80159F20",
-      "name": "func_80159F20",
+      "address": "0x8015C058",
+      "name": "func_8015C058",
       "size": 224
     },
     {
-      "address": "0x8015A000",
+      "address": "0x8015C138",
       "name": "RicStepHit",
-      "size": 3012
+      "size": 3076
     },
     {
-      "address": "0x8015ABC4",
+      "address": "0x8015CD3C",
       "name": "RicStepBossGrab",
       "size": 480
     },
     {
-      "address": "0x8015ADA4",
+      "address": "0x8015CF1C",
       "name": "RicStepDead",
       "size": 1584
     },
     {
-      "address": "0x8015B3D4",
+      "address": "0x8015D54C",
       "name": "RicStepStandInAir",
       "size": 228
     },
     {
-      "address": "0x8015B4B8",
+      "address": "0x8015D630",
       "name": "RicStepEnableFlameWhip",
       "size": 244
     },
     {
-      "address": "0x8015B5AC",
+      "address": "0x8015D724",
       "name": "RicStepHydrostorm",
       "size": 92
     },
     {
-      "address": "0x8015B608",
+      "address": "0x8015D780",
       "name": "RicStepGenericSubwpnCrash",
       "size": 136
     },
     {
-      "address": "0x8015B690",
+      "address": "0x8015D808",
       "name": "RicStepThrowDaggers",
       "size": 260
     },
     {
-      "address": "0x8015B794",
+      "address": "0x8015D90C",
       "name": "RicStepDeadPrologue",
-      "size": 1360
+      "size": 2876
     },
     {
-      "address": "0x8015BCE4",
+      "address": "0x8015DE5C",
       "name": "RicStepSlide",
       "size": 744
     },
     {
-      "address": "0x8015BFCC",
-      "name": "func_8015BFCC",
+      "address": "0x8015E144",
+      "name": "func_8015E144",
       "size": 336
     },
     {
-      "address": "0x8015C11C",
+      "address": "0x8015E294",
       "name": "RicStepTeleport",
       "size": 436
     },
     {
-      "address": "0x8015C2D0",
+      "address": "0x8015E448",
       "name": "RicStepSlideKick",
-      "size": 756
+      "size": 836
     },
     {
-      "address": "0x8015C5C4",
+      "address": "0x8015E78C",
       "name": "RicStepBladeDash",
       "size": 304
     },
     {
-      "address": "0x8015C6F4",
+      "address": "0x8015E8BC",
       "name": "RicStepHighJump",
-      "size": 516
+      "size": 452
     },
     {
-      "address": "0x8015C8F8",
+      "address": "0x8015EA80",
       "name": "InitRicAfterImage",
       "size": 552
     },
     {
-      "address": "0x8015CB20",
+      "address": "0x8015ECA8",
       "name": "DrawRicAfterImage",
       "size": 564
     },
     {
-      "address": "0x8015CD54",
+      "address": "0x8015EEDC",
       "name": "RicSetStep",
       "size": 24
     },
     {
-      "address": "0x8015CD6C",
+      "address": "0x8015EEF4",
       "name": "RicSetAnimation",
       "size": 28
     },
     {
-      "address": "0x8015CD88",
+      "address": "0x8015EF10",
       "name": "RicDecelerateX",
       "size": 72
     },
     {
-      "address": "0x8015CDD0",
+      "address": "0x8015EF58",
       "name": "DecelerateY",
       "size": 72
     },
     {
-      "address": "0x8015CE18",
+      "address": "0x8015EFA0",
       "name": "RicCheckFacing",
       "size": 184
     },
     {
-      "address": "0x8015CED0",
+      "address": "0x8015F058",
       "name": "RicSetSpeedX",
       "size": 40
     },
     {
-      "address": "0x8015CEF8",
-      "name": "func_8015CEF8",
+      "address": "0x8015F080",
+      "name": "func_8015F080",
       "size": 40
     },
     {
-      "address": "0x8015CF20",
+      "address": "0x8015F0A8",
       "name": "RicSetInvincibilityFrames",
       "size": 132
     },
     {
-      "address": "0x8015CFA4",
+      "address": "0x8015F12C",
       "name": "DisableAfterImage",
       "size": 208
     },
     {
-      "address": "0x8015D074",
-      "name": "func_8015D074",
+      "address": "0x8015F1FC",
+      "name": "func_8015F1FC",
       "size": 40
     },
     {
-      "address": "0x8015D09C",
+      "address": "0x8015F224",
       "name": "RicSetDebug",
       "size": 32
     },
     {
-      "address": "0x8015D0BC",
+      "address": "0x8015F244",
       "name": "RicSetInit",
       "size": 88
     },
     {
-      "address": "0x8015D114",
+      "address": "0x8015F29C",
       "name": "RicSetCrouch",
       "size": 208
     },
     {
-      "address": "0x8015D1E4",
+      "address": "0x8015F36C",
       "name": "RicSetStand",
       "size": 104
     },
     {
-      "address": "0x8015D24C",
-      "name": "func_8015D24C",
-      "size": 128
+      "address": "0x8015F3D4",
+      "name": "func_8015F3D4",
+      "size": 140
     },
     {
-      "address": "0x8015D2CC",
+      "address": "0x8015F460",
+      "name": "func_8015F460",
+      "size": 176
+    },
+    {
+      "address": "0x8015F510",
+      "name": "func_8015F510",
+      "size": 104
+    },
+    {
+      "address": "0x8015F578",
+      "name": "func_8015F578",
+      "size": 164
+    },
+    {
+      "address": "0x8015F61C",
+      "name": "func_8015F61C",
+      "size": 196
+    },
+    {
+      "address": "0x8015F6E0",
+      "name": "func_8015F6E0",
+      "size": 188
+    },
+    {
+      "address": "0x8015F79C",
+      "name": "func_8015F79C",
+      "size": 200
+    },
+    {
+      "address": "0x8015F864",
+      "name": "func_8015F864",
+      "size": 236
+    },
+    {
+      "address": "0x8015F950",
+      "name": "func_8015F950",
+      "size": 340
+    },
+    {
+      "address": "0x8015FAA4",
       "name": "RicSetWalk",
       "size": 156
     },
     {
-      "address": "0x8015D368",
+      "address": "0x8015FB40",
       "name": "RicSetRun",
       "size": 140
     },
     {
-      "address": "0x8015D3F4",
+      "address": "0x8015FBCC",
       "name": "RicSetFall",
       "size": 280
     },
     {
-      "address": "0x8015D50C",
+      "address": "0x8015FCE4",
       "name": "RicSetJump",
       "size": 256
     },
     {
-      "address": "0x8015D60C",
+      "address": "0x8015FDE4",
       "name": "RicSetHighJump",
       "size": 176
     },
     {
-      "address": "0x8015D6BC",
+      "address": "0x8015FE94",
       "name": "RicCheckSubwpnChainLimit",
       "size": 128
     },
     {
-      "address": "0x8015D73C",
-      "name": "func_8015D73C",
-      "size": 380
+      "address": "0x8015FF14",
+      "name": "func_8015FF14",
+      "size": 1900
     },
     {
-      "address": "0x8015D8B8",
+      "address": "0x80160090",
       "name": "RicDoAttack",
-      "size": 684
+      "size": 1520
     },
     {
-      "address": "0x8015DB64",
+      "address": "0x8016033C",
       "name": "RicDoCrash",
       "size": 836
     },
     {
-      "address": "0x8015DEA8",
+      "address": "0x80160680",
       "name": "RicSetDeadPrologue",
       "size": 32
     },
     {
-      "address": "0x8015DEC8",
+      "address": "0x801606A0",
       "name": "RicSetSlide",
       "size": 140
     },
     {
-      "address": "0x8015DF54",
+      "address": "0x8016072C",
       "name": "RicSetSlideKick",
-      "size": 164
+      "size": 184
     },
     {
-      "address": "0x8015DFF8",
+      "address": "0x801607E4",
       "name": "RicSetBladeDash",
       "size": 172
     },
     {
-      "address": "0x8015E0A4",
+      "address": "0x80160890",
       "name": "RicCheckInput",
-      "size": 2000
+      "size": 2056
     },
     {
-      "address": "0x8015E874",
+      "address": "0x80161098",
       "name": "DebugShowWaitInfo",
       "size": 160
     },
     {
-      "address": "0x8015E914",
+      "address": "0x80161138",
       "name": "DebugInputWait",
       "size": 100
     },
     {
-      "address": "0x8015E978",
-      "name": "func_8015E978",
+      "address": "0x8016119C",
+      "name": "func_8016119C",
       "size": 816
     },
     {
-      "address": "0x8015ECA8",
+      "address": "0x801614CC",
       "name": "RicGetPlayerSensor",
       "size": 76
     },
     {
-      "address": "0x8015ECF4",
+      "address": "0x80161518",
       "name": "RicCheckFloor",
       "size": 1576
     },
     {
-      "address": "0x8015F31C",
+      "address": "0x80161B40",
       "name": "RicCheckCeiling",
       "size": 1516
     },
     {
-      "address": "0x8015F908",
+      "address": "0x8016212C",
       "name": "RicCheckWallRight",
       "size": 620
     },
     {
-      "address": "0x8015FB74",
+      "address": "0x80162398",
       "name": "RicCheckWallLeft",
       "size": 632
     },
     {
-      "address": "0x8015FDEC",
+      "address": "0x80162610",
       "name": "RicGetFreeEntity",
       "size": 116
     },
     {
-      "address": "0x8015FE60",
+      "address": "0x80162684",
       "name": "RicGetFreeEntityReverse",
       "size": 132
     },
     {
-      "address": "0x8015FEE4",
-      "name": "func_8015FEE4",
+      "address": "0x80162708",
+      "name": "func_80162708",
       "size": 108
     },
     {
-      "address": "0x8015FF50",
-      "name": "func_8015FF50",
+      "address": "0x80162774",
+      "name": "func_80162774",
       "size": 92
     },
     {
-      "address": "0x8015FFAC",
+      "address": "0x801627D0",
       "name": "RicSetSubweaponParams",
       "size": 204
     },
     {
-      "address": "0x80160078",
+      "address": "0x8016289C",
       "name": "RicCheckSubweapon",
       "size": 556
     },
     {
-      "address": "0x801602A4",
-      "name": "func_801602A4",
+      "address": "0x80162AC8",
+      "name": "func_80162AC8",
       "size": 248
     },
     {
-      "address": "0x8016039C",
+      "address": "0x80162BC0",
       "name": "RicEntityHitByHoly",
       "size": 820
     },
     {
-      "address": "0x801606D0",
+      "address": "0x80162EF4",
       "name": "RicEntityHitByDark",
       "size": 472
     },
     {
-      "address": "0x801608A8",
+      "address": "0x801630CC",
       "name": "RicEntityDummy",
       "size": 8
     },
     {
-      "address": "0x801608B0",
+      "address": "0x801630D4",
       "name": "RicEntityNotImplemented4",
       "size": 8
     },
     {
-      "address": "0x801608B8",
+      "address": "0x801630DC",
       "name": "RicUpdatePlayerEntities",
       "size": 760
     },
     {
-      "address": "0x80160BB0",
+      "address": "0x801633D4",
       "name": "RicCreateEntFactoryFromEntity",
       "size": 204
     },
     {
-      "address": "0x80160C7C",
-      "name": "func_80160C7C",
-      "size": 1244
+      "address": "0x801634A0",
+      "name": "func_801634A0",
+      "size": 5340
     },
     {
-      "address": "0x80161158",
+      "address": "0x8016397C",
       "name": "RicEntitySlideKick",
       "size": 244
     },
     {
-      "address": "0x8016124C",
-      "name": "func_8016124C",
-      "size": 288
+      "address": "0x80163A70",
+      "name": "func_80163A70",
+      "size": 332
     },
     {
-      "address": "0x8016136C",
+      "address": "0x80163BBC",
       "name": "RicEntityBladeDash",
       "size": 192
     },
     {
-      "address": "0x8016142C",
-      "name": "func_8016142C",
+      "address": "0x80163C7C",
+      "name": "func_80163C7C",
       "size": 184
     },
     {
-      "address": "0x801614E4",
+      "address": "0x80163D34",
       "name": "RicEntitySmokePuff",
       "size": 1208
     },
     {
-      "address": "0x8016199C",
+      "address": "0x801641EC",
       "name": "RicEntityHitByCutBlood",
       "size": 1968
     },
     {
-      "address": "0x8016214C",
-      "name": "func_8016214C",
+      "address": "0x8016499C",
+      "name": "func_8016499C",
       "size": 716
     },
     {
-      "address": "0x80162418",
-      "name": "func_80162418",
+      "address": "0x80164C68",
+      "name": "func_80164C68",
       "size": 248
     },
     {
-      "address": "0x80162510",
+      "address": "0x80164D60",
       "name": "RicEntityApplyMariaPowerAnim",
       "size": 1008
     },
     {
-      "address": "0x80162900",
-      "name": "func_80162900",
+      "address": "0x80165150",
+      "name": "func_80165150",
       "size": 548
     },
     {
-      "address": "0x80162B24",
-      "name": "func_80162B24",
+      "address": "0x80165374",
+      "name": "func_80165374",
       "size": 620
     },
     {
-      "address": "0x80162D90",
+      "address": "0x801655E0",
       "name": "RicEntityMariaPowers",
       "size": 1036
     },
     {
-      "address": "0x8016319C",
+      "address": "0x801659EC",
       "name": "RicEntityNotImplemented1",
       "size": 8
     },
     {
-      "address": "0x801631A4",
+      "address": "0x801659F4",
       "name": "RicEntityMaria",
       "size": 536
     },
     {
-      "address": "0x801633BC",
-      "name": "func_801633BC",
+      "address": "0x80165C0C",
+      "name": "func_80165C0C",
       "size": 92
     },
     {
-      "address": "0x80163418",
+      "address": "0x80165C68",
       "name": "RicEntityPlayerBlinkWhite",
       "size": 4776
     },
     {
-      "address": "0x801646C0",
-      "name": "func_801646C0",
+      "address": "0x80166F10",
+      "name": "func_80166F10",
       "size": 676
     },
     {
-      "address": "0x80164964",
+      "address": "0x801671B4",
       "name": "RicEntityShrinkingPowerUpRing",
       "size": 2484
     },
     {
-      "address": "0x80165318",
+      "address": "0x80167B68",
       "name": "RicEntityHitByIce",
       "size": 2232
     },
     {
-      "address": "0x80165BD0",
+      "address": "0x80168420",
       "name": "RicEntityHitByLightning",
       "size": 1832
     },
     {
-      "address": "0x801662F8",
-      "name": "func_801662F8",
+      "address": "0x80168B48",
+      "name": "func_80168B48",
       "size": 588
     },
     {
-      "address": "0x80166544",
-      "name": "func_80166544",
+      "address": "0x80168D94",
+      "name": "func_80168D94",
       "size": 32
     },
     {
-      "address": "0x80166564",
-      "name": "func_80166564",
+      "address": "0x80168DB4",
+      "name": "func_80168DB4",
       "size": 28
     },
     {
-      "address": "0x80166580",
-      "name": "RicEntityWhip",
-      "size": 1828
+      "address": "0x80168DD0",
+      "name": "func_80168DD0",
+      "size": 5900
     },
     {
-      "address": "0x80166CA4",
-      "name": "func_80166CA4",
-      "size": 4136
+      "address": "0x801694DC",
+      "name": "func_801694DC",
+      "size": 8232
     },
     {
-      "address": "0x80167CCC",
+      "address": "0x8016A504",
       "name": "RicEntityArmBrandishWhip",
       "size": 456
     },
     {
-      "address": "0x80167E94",
-      "name": "func_80167E94",
+      "address": "0x8016A6CC",
+      "name": "func_8016A6CC",
       "size": 244
     },
     {
-      "address": "0x80167F88",
+      "address": "0x8016A7C0",
       "name": "RicEntityNotImplemented2",
       "size": 8
     },
     {
-      "address": "0x80167F90",
+      "address": "0x8016A7C8",
       "name": "RicEntityNotImplemented3",
       "size": 8
     },
     {
-      "address": "0x80167F98",
-      "name": "func_80167F98",
+      "address": "0x8016A7D0",
+      "name": "func_8016A7D0",
       "size": 8
     },
     {
-      "address": "0x80167FA0",
+      "address": "0x8016A7D8",
       "name": "RicEntitySubwpnHolyWaterBreakGlass",
       "size": 1108
     },
     {
-      "address": "0x801683F4",
+      "address": "0x8016AC2C",
       "name": "RicEntityCrashHydroStorm",
       "size": 1008
     },
     {
-      "address": "0x801687E4",
+      "address": "0x8016B01C",
       "name": "RicCheckHolyWaterCollision",
       "size": 344
     },
     {
-      "address": "0x8016893C",
-      "name": "func_8016893C",
+      "address": "0x8016B174",
+      "name": "func_8016B174",
       "size": 204
     },
     {
-      "address": "0x80168A08",
-      "name": "func_80168A08",
-      "size": 1352
+      "address": "0x8016B240",
+      "name": "func_8016B240",
+      "size": 3992
     },
     {
-      "address": "0x80168F50",
+      "address": "0x8016B788",
       "name": "RicEntitySubwpnHolyWaterFlame",
       "size": 1548
     },
     {
-      "address": "0x8016955C",
+      "address": "0x8016BD94",
       "name": "RicEntitySubwpnCrashCross",
       "size": 1092
     },
     {
-      "address": "0x801699A0",
+      "address": "0x8016C1D8",
       "name": "RicEntityRevivalColumn",
       "size": 660
     },
     {
-      "address": "0x80169C34",
+      "address": "0x8016C46C",
       "name": "RicEntitySubwpnCross",
       "size": 1292
     },
     {
-      "address": "0x8016A140",
-      "name": "func_8016A140",
+      "address": "0x8016C978",
+      "name": "func_8016C978",
       "size": 356
     },
     {
-      "address": "0x8016A2A4",
+      "address": "0x8016CADC",
       "name": "RicEntitySubwpnCrossTrail",
       "size": 400
     },
     {
-      "address": "0x8016A434",
+      "address": "0x8016CC6C",
       "name": "RicEntitySubwpnCrashCrossParticles",
       "size": 872
     },
     {
-      "address": "0x8016A79C",
+      "address": "0x8016CFD4",
       "name": "RicEntitySubwpnThrownAxe",
       "size": 1800
     },
     {
-      "address": "0x8016AEA4",
+      "address": "0x8016D6DC",
       "name": "RicEntityCrashAxe",
       "size": 1868
     },
     {
-      "address": "0x8016B5F0",
+      "address": "0x8016DE28",
       "name": "RicEntitySubwpnKnife",
       "size": 2088
     },
     {
-      "address": "0x8016BE18",
+      "address": "0x8016E650",
       "name": "ReboundStoneBounce1",
       "size": 68
     },
     {
-      "address": "0x8016BE5C",
+      "address": "0x8016E694",
       "name": "ReboundStoneBounce2",
       "size": 80
     },
     {
-      "address": "0x8016BEAC",
+      "address": "0x8016E6E4",
       "name": "RicEntitySubwpnReboundStone",
       "size": 2112
     },
     {
-      "address": "0x8016C6EC",
+      "address": "0x8016EF24",
       "name": "RicEntitySubwpnThrownVibhuti",
       "size": 1288
     },
     {
-      "address": "0x8016CBF4",
+      "address": "0x8016F42C",
       "name": "PrimDecreaseBrightness",
       "size": 112
     },
     {
-      "address": "0x8016CC64",
+      "address": "0x8016F49C",
       "name": "RicEntitySubwpnAgunea",
-      "size": 1344
+      "size": 5440
     },
     {
-      "address": "0x8016D1A4",
+      "address": "0x8016F9DC",
       "name": "RicEntityAguneaHitEnemy",
       "size": 1716
     },
     {
-      "address": "0x8016D858",
+      "address": "0x80170090",
       "name": "RicEntityVibhutiCrashCloud",
       "size": 432
     },
     {
-      "address": "0x8016DA08",
+      "address": "0x80170240",
       "name": "RicEntityCrashVibhuti",
       "size": 1096
     },
     {
-      "address": "0x8016DE50",
+      "address": "0x80170688",
       "name": "RicEntityCrashReboundStoneParticles",
       "size": 164
     },
     {
-      "address": "0x8016DEF4",
-      "name": "func_8016DEF4",
+      "address": "0x8017072C",
+      "name": "func_8017072C",
       "size": 1456
     },
     {
-      "address": "0x8016E4A4",
+      "address": "0x80170CDC",
       "name": "RicEntityCrashReboundStoneExplosion",
       "size": 944
     },
     {
-      "address": "0x8016E854",
+      "address": "0x8017108C",
       "name": "RicEntityCrashBible",
-      "size": 328
+      "size": 3700
     },
     {
-      "address": "0x8016E99C",
+      "address": "0x801711D4",
       "name": "RicEntityCrashBibleBeam",
       "size": 1400
     },
     {
-      "address": "0x8016EF14",
-      "name": "func_8016EF14",
-      "size": 1972
+      "address": "0x8017174C",
+      "name": "func_8017174C",
+      "size": 6068
     },
     {
-      "address": "0x8016F6C8",
-      "name": "func_8016F6C8",
+      "address": "0x80171F00",
+      "name": "func_80171F00",
       "size": 1368
     },
     {
-      "address": "0x8016FC20",
+      "address": "0x80172458",
       "name": "RicEntityCrashStopwatchDoneSparkle",
       "size": 3672
     },
     {
-      "address": "0x80170A78",
+      "address": "0x801732B0",
       "name": "RicEntityStopwatchCrashLightning",
       "size": 164
     },
     {
-      "address": "0x80170B1C",
+      "address": "0x80173354",
       "name": "RicEntityCrashStopwatch",
       "size": 212
     },
     {
-      "address": "0x80170BF0",
+      "address": "0x80173428",
       "name": "GetAguneaLightningAngle",
       "size": 436
     },
     {
-      "address": "0x80170DA4",
+      "address": "0x801735DC",
       "name": "AguneaShuffleParams",
       "size": 168
     },
     {
-      "address": "0x80170E4C",
+      "address": "0x80173684",
       "name": "RicEntityAguneaLightning",
       "size": 1608
     },
     {
-      "address": "0x80171494",
+      "address": "0x80173CCC",
       "name": "RicEntityAguneaCircle",
       "size": 1720
     },
     {
-      "address": "0x80171B4C",
+      "address": "0x80174384",
       "name": "RicEntitySubwpnStopwatchCircle",
       "size": 904
     },
     {
-      "address": "0x80171ED4",
+      "address": "0x8017470C",
       "name": "RicEntitySubwpnStopwatch",
       "size": 4420
     },
     {
-      "address": "0x80173018",
+      "address": "0x80175850",
       "name": "RicEntitySubwpnBibleTrail",
       "size": 536
     },
     {
-      "address": "0x80173230",
+      "address": "0x80175A68",
       "name": "RicEntitySubwpnBible",
       "size": 1420
     },
     {
-      "address": "0x801737BC",
+      "address": "0x80175FF4",
       "name": "RicEntityCrashCrossBeam",
       "size": 2264
     }
-  ]
+  ],
+  "labels": []
 }

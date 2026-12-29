@@ -9,12 +9,17 @@ public static partial class WidescreenPatch
 {
     public static bool Unstretch => WidescreenOptions.Unstretch;
     public static bool OriginalAspect => WidescreenOptions.OriginalAspect;
-    public static bool Zoomed => !WidescreenOptions.Letterbox && !OriginalAspect && !_zoomSuspended;
+    public static bool Zoomed => !WidescreenOptions.Letterbox && !OriginalAspect && !_zoomSuspended && !_fullScreen;
     public static float StageAspect => WidescreenOptions.Aspect;
     public const int StageWidth = 256;
     public const int StageHeight = 240;
     public const int StageViewTop = 0x14;
     public const int StageViewHeight = 0xCF;
+
+    // SotN Ultimate v1.6 Screen: Classic (0) / Full (1) bit in g_ModFlags (0x8003C0E7 & 0x02).
+    const uint ModFlagsAddr = 0x8003C0E7;
+    const byte ModFullScreenFlag = 0x02;
+    public static bool IsFullScreen(IMemory m) => (m.ReadU8(ModFlagsAddr) & ModFullScreenFlag) != 0;
 
     public static float SourceAspect => (Unstretch ? (float)StageWidth / StageHeight : 4f / 3f) *
                                         (Zoomed ? (float)StageHeight / StageViewHeight : 1f);
@@ -96,21 +101,34 @@ public static partial class WidescreenPatch
 
     public static void ConfigStageClip(CpuContext c, IMemory m)
     {
-        ApplyStageClip(m, c.A0 != 0);
+        _fullScreen = IsFullScreen(m);
+        _lastClipBufferOffset = c.A0 != 0;
+        Refresh();
+        ApplyStageClip(m, _lastClipBufferOffset);
         if (DisplayModeHooks.IsStage) ApplyStageView(m);
     }
 
     static bool _viewPending;
     static bool _zoomSuspended;
+    static bool _fullScreen;
+    static bool _lastClipBufferOffset;
 
     static void ApplyPendingView(TilemapRenderedEvent e)
     {
+        var m = e.Memory;
+        bool fullScreen = IsFullScreen(m);
+        if (fullScreen != _fullScreen)
+        {
+            _fullScreen = fullScreen;
+            if (DisplayModeHooks.IsStage)
+                ApplyStageClip(m, _lastClipBufferOffset);
+            _viewPending = true;
+        }
         if (!_viewPending) return;
         _viewPending = false;
         Refresh();
         if (!DisplayModeHooks.IsStage) return;
 
-        var m = e.Memory;
         ApplyStageView(m);
         if (!Zoomed) ClearStageBuffers(m);
     }
@@ -151,13 +169,15 @@ public static partial class WidescreenPatch
 
     static void ApplyStageClip(IMemory m, bool bufferOffset)
     {
-        ushort buf1Top = (ushort)((bufferOffset ? 0x100 : 0) + StageViewTop);
+        ushort viewTop = _fullScreen ? (ushort)0 : (ushort)StageViewTop;
+        ushort viewHeight = _fullScreen ? (ushort)StageHeight : (ushort)StageViewHeight;
+        ushort buf1Top = (ushort)((bufferOffset ? 0x100 : 0) + viewTop);
 
         for (int i = 0; i < 2; i++)
         {
             uint draw = Buf(i) + DrawOfs;
-            m.WriteU16(draw + 0x02, i == 0 ? (ushort)StageViewTop : buf1Top);
-            m.WriteU16(draw + 0x06, StageViewHeight);
+            m.WriteU16(draw + 0x02, i == 0 ? viewTop : buf1Top);
+            m.WriteU16(draw + 0x06, viewHeight);
             m.WriteU8(draw + 0x16, 0);
             m.WriteU8(draw + 0x18, 1);
             m.WriteU8(draw + 0x19, 0);

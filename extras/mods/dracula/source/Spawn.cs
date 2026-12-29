@@ -15,19 +15,19 @@ namespace DraculaMod;
 /// </summary>
 public static class Spawn
 {
-    // Verified against the DRA function table in generated/dra.cs.
-    public const uint FnNormalFireball = 0x801274DCu;
-    public const uint FnBigFireball = 0x80127840u;
-    public const uint FnTeleport = 0x801243B0u;
-    public const uint FnBatFireball = 0x8012768Cu;
+    // Verified against the SotN Ultimate v1.6 DRA function table in generated/dra.cs.
+    public const uint FnNormalFireball = 0x80127150u;
+    public const uint FnBigFireball = 0x801274B4u;
+    public const uint FnTeleport = 0x80124050u;
+    public const uint FnBatFireball = 0x80127300u;
 
-    public const uint FnSetPlayerAnim = 0x8010DA48u;
+    public const uint FnSetPlayerAnim = 0x8010D2DCu;
 
     /// <summary>
     /// CreateEntFactoryFromEntity. The game's own spawner: given the player and a blueprint id it
     /// builds the whole effect - graphics, animation, count, timing - exactly as vanilla does.
     /// </summary>
-    public const uint FnCreateEntFactory = 0x8011AAFCu;
+    public const uint FnCreateEntFactory = 0x8011A604u;
 
     /// <summary>Blueprint the vanilla Hellfire cast uses, read straight out of PlayerStepHellfire.</summary>
     public const int BlueprintHellfire = 0x21;

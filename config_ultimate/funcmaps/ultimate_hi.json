@@ -1,0 +1,220 @@
+{
+  "functions": [
+    {
+      "address": "0x801F7800",
+      "name": "func_801F7800",
+      "size": 16
+    },
+    {
+      "address": "0x801F7810",
+      "name": "func_801F7810",
+      "size": 184
+    },
+    {
+      "address": "0x801F78C8",
+      "name": "func_801F78C8",
+      "size": 176
+    },
+    {
+      "address": "0x801F7990",
+      "name": "func_801F7990",
+      "size": 164
+    },
+    {
+      "address": "0x801F7A34",
+      "name": "func_801F7A34",
+      "size": 240
+    },
+    {
+      "address": "0x801F7B24",
+      "name": "func_801F7B24",
+      "size": 152
+    },
+    {
+      "address": "0x801F7BBC",
+      "name": "func_801F7BBC",
+      "size": 40
+    },
+    {
+      "address": "0x801F7BE4",
+      "name": "func_801F7BE4",
+      "size": 2624
+    },
+    {
+      "address": "0x801F8624",
+      "name": "func_801F8624",
+      "size": 276
+    },
+    {
+      "address": "0x801F8738",
+      "name": "func_801F8738",
+      "size": 168
+    },
+    {
+      "address": "0x801F87E0",
+      "name": "func_801F87E0",
+      "size": 844
+    },
+    {
+      "address": "0x801F8B2C",
+      "name": "func_801F8B2C",
+      "size": 128
+    },
+    {
+      "address": "0x801F8BAC",
+      "name": "func_801F8BAC",
+      "size": 276
+    },
+    {
+      "address": "0x801F8CC0",
+      "name": "func_801F8CC0",
+      "size": 964
+    },
+    {
+      "address": "0x801F9084",
+      "name": "func_801F9084",
+      "size": 96
+    },
+    {
+      "address": "0x801F90E4",
+      "name": "func_801F90E4",
+      "size": 344
+    },
+    {
+      "address": "0x801F9420",
+      "name": "func_801F9420",
+      "size": 228
+    },
+    {
+      "address": "0x801F9504",
+      "name": "func_801F9504",
+      "size": 320
+    },
+    {
+      "address": "0x801F9644",
+      "name": "func_801F9644",
+      "size": 204
+    },
+    {
+      "address": "0x801F9710",
+      "name": "func_801F9710",
+      "size": 88
+    },
+    {
+      "address": "0x801F9768",
+      "name": "func_801F9768",
+      "size": 32
+    },
+    {
+      "address": "0x801F9788",
+      "name": "func_801F9788",
+      "size": 180
+    },
+    {
+      "address": "0x801F983C",
+      "name": "func_801F983C",
+      "size": 748
+    },
+    {
+      "address": "0x801F9B28",
+      "name": "func_801F9B28",
+      "size": 56
+    },
+    {
+      "address": "0x801FA6E0",
+      "name": "func_801FA6E0",
+      "size": 88
+    },
+    {
+      "address": "0x801FA738",
+      "name": "func_801FA738",
+      "size": 520
+    },
+    {
+      "address": "0x801FA940",
+      "name": "func_801FA940",
+      "size": 796
+    },
+    {
+      "address": "0x801FAC5C",
+      "name": "func_801FAC5C",
+      "size": 336
+    },
+    {
+      "address": "0x801FADAC",
+      "name": "func_801FADAC",
+      "size": 1008
+    },
+    {
+      "address": "0x801FBB40",
+      "name": "func_801FBB40",
+      "size": 220
+    },
+    {
+      "address": "0x801FBC1C",
+      "name": "func_801FBC1C",
+      "size": 1092
+    },
+    {
+      "address": "0x801FC060",
+      "name": "func_801FC060",
+      "size": 132
+    },
+    {
+      "address": "0x801FC0E4",
+      "name": "func_801FC0E4",
+      "size": 376
+    },
+    {
+      "address": "0x801FC260",
+      "name": "func_801FC260",
+      "size": 60
+    },
+    {
+      "address": "0x801FC29C",
+      "name": "func_801FC29C",
+      "size": 812
+    },
+    {
+      "address": "0x801FC5D0",
+      "name": "func_801FC5D0",
+      "size": 8
+    },
+    {
+      "address": "0x801FC5D8",
+      "name": "func_801FC5D8",
+      "size": 648
+    },
+    {
+      "address": "0x801FC880",
+      "name": "func_801FC880",
+      "size": 80
+    },
+    {
+      "address": "0x801FC8D0",
+      "name": "func_801FC8D0",
+      "size": 80
+    },
+    {
+      "address": "0x801FC930",
+      "name": "func_801FC930",
+      "size": 60
+    },
+    {
+      "address": "0x801FC970",
+      "name": "func_801FC970",
+      "size": 104
+    },
+    {
+      "address": "0x801FC9D8",
+      "name": "func_801FC9D8",
+      "size": 352
+    },
+    {
+      "address": "0x801FCB90",
+      "name": "func_801FCB90",
+      "size": 72
+    }
+  ],
+  "labels": []
+}

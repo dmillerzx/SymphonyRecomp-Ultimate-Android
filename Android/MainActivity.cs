@@ -168,6 +168,10 @@ namespace RecompOne.SoTN.Android
                 try { DiscCheck.Register(); }
                 catch (Exception ex) { Console.Error.WriteLine($"[Android] Disc check registration failed: {ex.Message}"); }
 
+                // Register SotN Ultimate v1.6 CD LBA aliases (45 FS_*.BIN + 29 JPB1 banners).
+                try { UltimateV16Aliases.Register(); }
+                catch (Exception ex) { Console.Error.WriteLine($"[Android] Ultimate v1.6 LBA alias registration failed: {ex.Message}"); }
+
                 // Program.cs does this on desktop. The widescreen hooks are already compiled into
                 // generated/ and are being called, but without this listener nothing ever sets
                 // Display.WideAspect, so the game renders 4:3 however wide the menu asks for.
@@ -1671,7 +1675,7 @@ namespace RecompOne.SoTN.Android
             var body = new TextView(this)
             {
                 Text = error ?? "This app contains no game data. To play, provide your own pre-patched copy of "
-                     + "Castlevania: Symphony of the Night (Ultimate v1.5).\n\n"
+                     + "Castlevania: Symphony of the Night (Ultimate v1.6).\n\n"
                      + "Select a .chd file, or the .cue file and both .bin tracks together. They are copied into "
                      + "the app once, so this is only asked for on the first run.",
                 TextSize = 13.5f,
@@ -1861,7 +1865,7 @@ namespace RecompOne.SoTN.Android
                 var folderPicked = CollectPickedFromTree(treeUri);
                 if (folderPicked.Count == 0)
                 {
-                    RestartDiscSetup("No .chd, .cue or .bin files were found in that folder. Pick the folder containing your Ultimate v1.5 disc files.");
+                    RestartDiscSetup("No .chd, .cue or .bin files were found in that folder. Pick the folder containing your Ultimate v1.6 disc files.");
                     return;
                 }
 

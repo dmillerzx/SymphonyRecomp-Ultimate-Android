@@ -1,0 +1,80 @@
+{
+  "functions": [
+    {
+      "address": "0x801E8008",
+      "name": "func_801E8008",
+      "size": 48
+    },
+    {
+      "address": "0x801E8038",
+      "name": "func_801E8038",
+      "size": 132
+    },
+    {
+      "address": "0x801E80BC",
+      "name": "func_801E80BC",
+      "size": 560
+    },
+    {
+      "address": "0x801E82EC",
+      "name": "func_801E82EC",
+      "size": 196
+    },
+    {
+      "address": "0x801E83B0",
+      "name": "func_801E83B0",
+      "size": 328
+    },
+    {
+      "address": "0x801E84F8",
+      "name": "func_801E84F8",
+      "size": 304
+    },
+    {
+      "address": "0x801E8628",
+      "name": "func_801E8628",
+      "size": 644
+    },
+    {
+      "address": "0x801E88AC",
+      "name": "func_801E88AC",
+      "size": 856
+    },
+    {
+      "address": "0x801E8C04",
+      "name": "func_801E8C04",
+      "size": 316
+    },
+    {
+      "address": "0x801E8D40",
+      "name": "func_801E8D40",
+      "size": 12
+    },
+    {
+      "address": "0x801E8D4C",
+      "name": "func_801E8D4C",
+      "size": 236
+    },
+    {
+      "address": "0x801E8E38",
+      "name": "func_801E8E38",
+      "size": 96
+    },
+    {
+      "address": "0x801E8E98",
+      "name": "func_801E8E98",
+      "size": 1224
+    },
+    {
+      "address": "0x801E9360",
+      "name": "func_801E9360",
+      "size": 1232
+    },
+    {
+      "address": "0x801E9830",
+      "name": "func_801E9830",
+      "size": 128
+    }
+  ],
+  "labels": []
+}

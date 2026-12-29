@@ -8,7 +8,8 @@ namespace RecompOne.SoTN.Android;
 internal static class SaveStateTransfer
 {
     private const int MaxBytes = 32 * 1024 * 1024;
-    private const uint UltimateMainLoopReturnAddr = 0x800E3374u;
+    private const uint UltimateMainLoopReturnAddr = 0x800E3254u; // SotN Ultimate v1.6 DRA main loop return
+    private const uint UltimateV15MainLoopReturnAddr = 0x800E3374u;
 
     private static string SlotPath(string baseDir, int slot)
     {
@@ -81,7 +82,10 @@ internal static class SaveStateTransfer
             if (bytes.Length > MaxBytes || Encoding.ASCII.GetString(reader.ReadBytes(8)) != "SOTNSS05")
                 throw new InvalidDataException("Select a current SymphonyRecomp state (.sav), not a PlayStation memory card.");
             Skip(8 + 31 * 4); // timestamp and GPR0..30
-            if (reader.ReadUInt32() != UltimateMainLoopReturnAddr)
+            uint ra = reader.ReadUInt32();
+            if (ra == UltimateV15MainLoopReturnAddr)
+                throw new InvalidDataException("This state was saved on SotN Ultimate v1.5 and cannot be loaded on Ultimate v1.6. Use your in-game memory card (.srm) save instead.");
+            if (ra != UltimateMainLoopReturnAddr)
                 throw new InvalidDataException("This state was saved during a transition and cannot be loaded safely.");
             Skip(5 * 4); // HI, LO, SR, CAUSE, EPC
             int overlays = reader.ReadInt32();

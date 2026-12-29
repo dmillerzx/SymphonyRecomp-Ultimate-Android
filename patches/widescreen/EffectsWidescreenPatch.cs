@@ -54,7 +54,8 @@ public static partial class WidescreenPatch
         if (OriginalAspect || !DisplayModeHooks.IsStage) return;
         var m = e.Memory;
         if (!string.Equals(StageOverlay(m)?.Name, "no1", StringComparison.OrdinalIgnoreCase)) return;
-        uint fn = StageSym(m, "func_801BA2F4").Addr;
+        uint fn = StageSym(m, "func_801BA884").Addr;
+        if (fn == 0) fn = StageSym(m, "func_801BA2F4").Addr;
         if (fn == 0) fn = StageSym(m, "func_us_801BA290").Addr;
         if (fn == 0) return;
         for (int i = StageEntityStart; i < TotalEntityCount; i++)
@@ -771,15 +772,15 @@ public static partial class WidescreenPatch
         c.FP = c.FP + 0x1u;
         c.At = 0x801C0000u;
         c.At = c.At + c.S1;
-        m.WriteU16((c.At + 0x2D4Cu), (ushort)c.S0);
+        m.WriteU16((c.At + 0x2D90u), (ushort)c.S0);
         c.At = 0x801C0000u;
         c.At = c.At + c.S1;
-        m.WriteU16((c.At + 0x2D50u), (ushort)c.V0);
+        m.WriteU16((c.At + 0x2D94u), (ushort)c.V0);
         c.V0 = c.LO;
         c.V0 = (uint)((int)c.V0 >> 12);
         c.At = 0x801C0000u;
         c.At = c.At + c.S1;
-        m.WriteU16((c.At + 0x2D4Eu), (ushort)c.V0);
+        m.WriteU16((c.At + 0x2D92u), (ushort)c.V0);
         c.V0 = (int)c.FP < 16 ? 1u : 0u;
         if (c.V0 != 0u) {
             c.S1 = c.S1 + 0x8u;
@@ -789,7 +790,7 @@ public static partial class WidescreenPatch
         c.S7 = c.S7 + 0x1Cu;
         c.At = 0x801C0000u;
         c.At = c.At + c.S4;
-        m.WriteU8((c.At + 0x354Cu), (byte)c.S6);
+        m.WriteU8((c.At + 0x3590u), (byte)c.S6);
         c.S6 = c.S6 + 0x28u;
         c.V0 = c.S6 & 0x00FFu;
         c.T3 = m.ReadU16((c.SP + 0xC8u));
@@ -1091,7 +1092,7 @@ public static partial class WidescreenPatch
         c.A0 = 0x1F800000u;
         c.A0 = c.A0 | 0x0003u;
         c.A1 = 0x801C0000u;
-        c.A1 = c.A1 + 0x354Cu;
+        c.A1 = c.A1 + 0x3590u;
         L801BE7A0: ;
         c.V1 = c.FP & 0x0001u;
         c.V1 = c.V1 << 1;
@@ -1150,7 +1151,7 @@ public static partial class WidescreenPatch
         c.A2 = c.A2 + 0x4u;
         c.FP = 0u + 0u;
         c.T0 = 0x801C0000u;
-        c.T0 = c.T0 + 0x2D4Cu;
+        c.T0 = c.T0 + 0x2D90u;
         c.T2 = c.T0 + 0x80u;
         c.S0 = m.ReadU32((c.S3 + 0x7Cu));
         c.T1 = 0u | 0x0004u;
@@ -1375,13 +1376,13 @@ public static partial class WidescreenPatch
         c.V0 = m.ReadU32((c.At - 0x7F04u));
         switch (c.V0)
         {
-            case 0x801AC170u: goto L801AB104;
-            case 0x801AC278u: goto L801AB20C;
-            case 0x801AC2D4u: goto L801AB268;
-            case 0x801AC358u: goto L801AB2EC;
-            case 0x801AC3B0u: goto L801AB344;
-            case 0x801AC440u: goto L801AB3D4;
-            case 0x801AC550u: goto L801AB4E4;
+            case 0x801AC1B4u: goto L801AB104;
+            case 0x801AC2BCu: goto L801AB20C;
+            case 0x801AC318u: goto L801AB268;
+            case 0x801AC39Cu: goto L801AB2EC;
+            case 0x801AC3F4u: goto L801AB344;
+            case 0x801AC484u: goto L801AB3D4;
+            case 0x801AC594u: goto L801AB4E4;
             default: Dispatcher.Call(c, m, c.V0); return;
         }
         L801AB104: ;
@@ -2926,7 +2927,7 @@ public static partial class WidescreenPatch
 
     const uint OuterWallSkyBounds = 0x80180ED4;
     const uint OuterWallWeather = 0x80180EEC;
-    const uint OuterWallWaveOffsets = 0x801D635C;
+    const uint OuterWallWaveOffsets = 0x801D6EC4;
     const int OuterWallWaveRows = 13;
     const int OuterWallWaveFirstPrim = 5;
     const int InvertedOuterWallPrims = 64;
@@ -3105,19 +3106,21 @@ public static partial class WidescreenPatch
             uint entity = PedAt(i), fn = m.ReadU32(entity + EntPfnUpdate);
             if (fn == 0 || (m.ReadU32(entity + EntFlags) & 0x800000) == 0) continue;
             bool Match(string name) => StageSym(m, name).Addr == fn;
-            bool columns = (stage == "no4" && Match("func_us_801C1C94")) ||
-                (stage == "rno4" && Match("func_801C5748"));
-            bool waterfalls = (stage == "no4" && Match("func_us_801C1EE4")) ||
-                (stage == "rno4" && Match("func_801C59AC"));
-            bool cavernBackdrop = stage == "no4" && Match("func_us_801C1844");
+            bool columns = (stage == "no4" && (Match("func_801C2178") || Match("func_us_801C1C94"))) ||
+                (stage == "rno4" && (Match("func_801C5B54") || Match("func_801C5748")));
+            bool waterfalls = (stage == "no4" && (Match("func_801C23C8") || Match("func_us_801C1EE4"))) ||
+                (stage == "rno4" && (Match("func_801C5DB8") || Match("func_801C59AC")));
+            bool cavernBackdrop = stage == "no4" && (Match("func_801C1D28") || Match("func_us_801C1844"));
             bool bushes = ((stage is "no3" or "np3") && Match("EntityBackgroundBushes")) ||
                 (stage == "rno3" && Match("func_801B0F50"));
             bool warp = (stage == "wrp" && Match("EntityWarpRoom")) ||
                 (stage == "rwrp" && Match("EntityRWarpRoom"));
-            bool clouds = ((stage is "dai" or "bo5" or "rbo3" or "top" or "rtop") && Match("EntityClouds")) ||
-                (stage == "rdai" && Match("func_801C6FE4"));
+            bool clouds = ((stage is "dai" or "rbo3" or "top" or "rtop") && Match("EntityClouds")) ||
+                (stage == "bo5" && (Match("BO5_EntityClouds") || Match("EntityClouds"))) ||
+                (stage == "rdai" && (Match("func_801C7548") || Match("func_801C6FE4")));
             bool rows = ((stage is "nz0" or "rnz0") && Match("EntityPurpleBrickScrollingBackground")) ||
-                ((stage is "nz1" or "rnz1") && Match("EntityBackgroundGears")) ||
+                (stage == "nz1" && Match("EntityBackgroundGears")) ||
+                (stage == "rnz1" && (Match("RNZ1_EntityBackgroundGears") || Match("EntityBackgroundGears"))) ||
                 ((stage is "cat" or "rcat") && (Match("EntityCavernBackgroundLossoth") || Match("EntityCavernBackgroundDiscusLord"))) ||
                 (stage == "lib" && (Match("EntityBackgroundBookcase") || Match("EntityBackgroundFurniture"))) ||
                 (stage == "rlib" && (Match("RLIB_EntityBackgroundBookcase") || Match("RLIB_EntityBackgroundFurniture"))) ||
@@ -3127,7 +3130,7 @@ public static partial class WidescreenPatch
                 (stage == "dre" && Match("EntityBackgroundClouds"));
             bool corridor = (stage == "no0" && Match("func_us_801CC750")) ||
                 (stage == "rno0" && Match("func_801C08F8"));
-            bool outerWallSky = stage == "no1" && Match("func_us_801B6490");
+            bool outerWallSky = stage == "no1" && (Match("func_801B6A84") || Match("func_us_801B6490"));
             bool invertedOuterWallSky = stage == "rno1" && Match("func_801A68AC");
             if (!columns && !rows && !corridor && !waterfalls && !cavernBackdrop && !warp && !clouds && !bushes &&
                 !outerWallSky && !invertedOuterWallSky) continue;

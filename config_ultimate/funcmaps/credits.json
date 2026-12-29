@@ -1,0 +1,45 @@
+{
+  "functions": [
+    {
+      "address": "0x801E8000",
+      "name": "func_801E8000",
+      "size": 8
+    },
+    {
+      "address": "0x801E8008",
+      "name": "func_801E8008",
+      "size": 196
+    },
+    {
+      "address": "0x801E80CC",
+      "name": "func_801E80CC",
+      "size": 224
+    },
+    {
+      "address": "0x801E81AC",
+      "name": "func_801E81AC",
+      "size": 24
+    },
+    {
+      "address": "0x801E81C4",
+      "name": "func_801E81C4",
+      "size": 200
+    },
+    {
+      "address": "0x801E828C",
+      "name": "func_801E828C",
+      "size": 140
+    },
+    {
+      "address": "0x801E8318",
+      "name": "func_801E8318",
+      "size": 72
+    },
+    {
+      "address": "0x801E8360",
+      "name": "func_801E8360",
+      "size": 148
+    }
+  ],
+  "labels": []
+}

@@ -9341,7 +9341,7 @@ public static partial class RandoPatch
         c.RA = 0x800FBCF4u;
         SoTN_dra.func_800FAC30(c, m);
         c.RA = 0x800FBCFCu;
-        SoTN_dra.func_800FB9BC(c, m);
+        SoTN_dra.func_800FA560(c, m);
         c.V0 = 0x80090000u;
         c.V0 = m.ReadU32((c.V0 + 0x7C00u));
         c.V1 = 0x80090000u;
