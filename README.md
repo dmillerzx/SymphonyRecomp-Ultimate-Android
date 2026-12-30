@@ -63,6 +63,17 @@
 
 ---
 
+### Upstream vs. This Fork
+
+> **Latest Verified Build:** [`v0.14.19`](https://github.com/dmillerzx/SymphonyRecomp-Ultimate-Android/releases/latest) — verified 1080p 60 FPS on Retroid Pocket 5 (Snapdragon 865 / Adreno 650)
+
+| | Upstream (`sergiomanzur/SymphonyRecomp`) | This Fork (`dmillerzx/SymphonyRecomp-Ultimate-Android`) |
+| :--- | :--- | :--- |
+| **Game Target** | Vanilla USA SotN | **SOTN Ultimate v1.5** (`renanbianchi/sotn-ultimate`) |
+| **APK Releases / Obtainium** | Upstream vanilla builds | Signed, Obtainium-ready APKs + `.sha256` checksums |
+| **Key Additions** | Core PS1 static recompilation | Ultimate v1.5 hooks, `NO3`/teleport/Gladius fixes, 2x XP/Drop QoL, dual-screen companion panel, `.chd` import, SAF save-state sharing |
+| **Issue Tracker** | Upstream vanilla tracker | [Android Issues](https://github.com/dmillerzx/SymphonyRecomp-Ultimate-Android/issues) |
+
 ### What Makes This Android Fork Different
 
 | Feature | Android Handheld Implementation |
