@@ -34,7 +34,7 @@ public static partial class SoTN_rbo2
 
 public static partial class SoTN_bo5
 {
-    public static void func_801A4A4C(CpuContext c, IMemory m) => SoTN_bo5.func_801A4F6C_bo5(c, m);
+    public static void func_801A4A4C(CpuContext c, IMemory m) => SoTN_bo5.func_801A4F6C(c, m);
 }
 
 public static partial class SoTN_ric
