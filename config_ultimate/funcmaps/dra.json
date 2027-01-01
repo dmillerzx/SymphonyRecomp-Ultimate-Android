@@ -2238,17 +2238,7 @@
     {
       "address": "0x801074D8",
       "name": "func_801074D8",
-      "size": 632
-    },
-    {
-      "address": "0x80107750",
-      "name": "func_80107750",
-      "size": 56
-    },
-    {
-      "address": "0x80107758",
-      "name": "func_80107758",
-      "size": 48
+      "size": 688
     },
     {
       "address": "0x80107788",
