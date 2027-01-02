@@ -76,16 +76,6 @@
       "size": 8
     },
     {
-      "address": "0x800C3BC4",
-      "name": "func_800C3BC4",
-      "size": 1980
-    },
-    {
-      "address": "0x800C4380",
-      "name": "func_800C4380",
-      "size": 1972
-    },
-    {
       "address": "0x800C6074",
       "name": "func_800C6074",
       "size": 12
@@ -3888,41 +3878,6 @@
     {
       "address": "0x801362A4",
       "name": "func_801362A4",
-      "size": 8
-    },
-    {
-      "address": "0x80180490",
-      "name": "func_80180490",
-      "size": 8
-    },
-    {
-      "address": "0x801821D0",
-      "name": "func_801821D0",
-      "size": 8
-    },
-    {
-      "address": "0x801858C0",
-      "name": "func_801858C0",
-      "size": 8
-    },
-    {
-      "address": "0x80194090",
-      "name": "func_80194090",
-      "size": 8
-    },
-    {
-      "address": "0x8019A780",
-      "name": "func_8019A780",
-      "size": 8
-    },
-    {
-      "address": "0x8019B380",
-      "name": "func_8019B380",
-      "size": 8
-    },
-    {
-      "address": "0x8019BF70",
-      "name": "func_8019BF70",
       "size": 8
     }
   ],
